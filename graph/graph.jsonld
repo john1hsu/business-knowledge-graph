@@ -9724,6 +9724,107 @@
       ]
     },
     {
+      "@id": "kt:triz",
+      "@type": "kto:Framework",
+      "skos:prefLabel": "TRIZ: Altshuller's Contradiction-Based Method for Inventive Problem Solving",
+      "skos:definition": "A systematic problem-solving method developed in the Soviet Union by Genrich Altshuller from the study of patents, which treats hard design problems as contradictions between parameters and resolves them with a standard set of 40 inventive principles indexed by a contradiction matrix; used in engineering and new product development and criticized as complex to learn and thinly tested empirically.",
+      "kto:domain": "consulting-and-problem-solving",
+      "dcterms:created": "2026-11-29",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Tool 13: TRIZ (Toolkit on New Product Development and Inventions in the Public Domain)",
+          "dcterms:publisher": "World Intellectual Property Organization (WIPO)",
+          "schema:url": "https://www.wipo.int/export/sites/www/tisc/en/docs/tisc-toolkit-triz-description.pdf",
+          "kto:sourceType": "intergovernmental"
+        },
+        {
+          "dcterms:title": "A metodologia criativa TRIZ analisada por meio de um estudo em patentes",
+          "dcterms:publisher": "Exacta (Universidade Nove de Julho), via Redalyc",
+          "schema:url": "https://www.redalyc.org/pdf/810/81049426012.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Evaluating TRIZ with and without LLM support: an experimental study on engineering problem-solving",
+          "dcterms:publisher": "Proceedings of the Design Society (Cambridge University Press)",
+          "schema:url": "https://www.cambridge.org/core/product/09B3955101E1013E73E8EB6C528DAE56/core-reader",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "TRIZ",
+          "dcterms:publisher": "The Pennsylvania State University, Creativity site",
+          "schema:url": "https://creativity.psu.edu/project/triz",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "A review of TRIZ its benefits and challenges in practice",
+          "dcterms:publisher": "R&D Today (RADMA)",
+          "schema:url": "https://rndtoday.co.uk/?p=552",
+          "kto:sourceType": "organization"
+        },
+        {
+          "dcterms:title": "The World According to TRIZ",
+          "dcterms:publisher": "Bloomberg",
+          "schema:url": "https://www.bloomberg.com/news/articles/2006-05-30/the-world-according-to-triz",
+          "kto:sourceType": "news"
+        }
+      ],
+      "kto:file": "articles/consulting-and-problem-solving/triz.md",
+      "skos:altLabel": [
+        "triz",
+        "theory of inventive problem solving",
+        "theory of solving inventive problems",
+        "teoriya resheniya izobretatelskikh zadach",
+        "triz methodology"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:structured-problem-solving"
+        },
+        {
+          "@id": "kt:innovation-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:root-cause-analysis"
+        },
+        {
+          "@id": "kt:stage-gate-process"
+        },
+        {
+          "@id": "kt:kepner-tregoe-method"
+        },
+        {
+          "@id": "kt:business-model-canvas"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:genrich-altshuller"
+        }
+      ],
+      "kto:appliesTo": [
+        {
+          "@id": "kt:new-product-development"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:samsung-electronics"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:brainstorming"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:design-thinking"
+        }
+      ]
+    },
+    {
       "@id": "kt:wicked-problems",
       "@type": "kto:Concept",
       "skos:prefLabel": "Wicked Problems: Rittel and Webber's Tame-versus-Wicked Distinction",

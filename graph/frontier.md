@@ -8,6 +8,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
+| `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique`, `kt:triz` |
 | `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory` |
 | `kt:creating-shared-value` | `kt:corporate-social-responsibility`, `kt:base-of-the-pyramid`, `kt:michael-porter` |
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
@@ -38,7 +39,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:bell-labs` | `kt:fault-tree-analysis`, `kt:statistical-process-control` |
 | `kt:black-scholes-model` | `kt:arbitrage`, `kt:real-options` |
 | `kt:bounded-rationality` | `kt:effectuation`, `kt:decision-making` |
-| `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique` |
 | `kt:brand-management` | `kt:procter-and-gamble`, `kt:brand-equity` |
 | `kt:bruce-henderson` | `kt:bcg-growth-share-matrix`, `kt:experience-curve` |
 | `kt:business-administration` | `kt:management`, `kt:marketing` |
@@ -371,6 +371,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:gary-klein` | `kt:premortem` |
 | `kt:gary-latham` | `kt:goal-setting-theory` |
 | `kt:ge-mckinsey-matrix` | `kt:bcg-growth-share-matrix` |
+| `kt:genrich-altshuller` | `kt:triz` |
 | `kt:george-m-beal` | `kt:technology-adoption-life-cycle` |
 | `kt:gig-economy` | `kt:sharing-economy` |
 | `kt:glass-lewis` | `kt:proxy-advisory-firm` |
@@ -636,6 +637,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:ronald-coase` | `kt:transaction-cost-economics` |
 | `kt:rule-10b-18` | `kt:share-repurchase` |
 | `kt:sam-walton` | `kt:walmart` |
+| `kt:samsung-electronics` | `kt:triz` |
 | `kt:sandra-vandermerwe` | `kt:servitization` |
 | `kt:sap` | `kt:enterprise-resource-planning` |
 | `kt:saras-sarasvathy` | `kt:effectuation` |

@@ -5905,6 +5905,29 @@
     ]
   },
   {
+    "id": "kt:triz",
+    "title": "TRIZ: Altshuller's Contradiction-Based Method for Inventive Problem Solving",
+    "aliases": [
+      "triz",
+      "theory of inventive problem solving",
+      "theory of solving inventive problems",
+      "teoriya resheniya izobretatelskikh zadach",
+      "triz methodology"
+    ],
+    "type": "Framework",
+    "domain": "consulting-and-problem-solving",
+    "file": "articles/consulting-and-problem-solving/triz.md",
+    "created": "2026-11-29",
+    "source_urls": [
+      "https://www.wipo.int/export/sites/www/tisc/en/docs/tisc-toolkit-triz-description.pdf",
+      "https://www.redalyc.org/pdf/810/81049426012.pdf",
+      "https://www.cambridge.org/core/product/09B3955101E1013E73E8EB6C528DAE56/core-reader",
+      "https://creativity.psu.edu/project/triz",
+      "https://rndtoday.co.uk/?p=552",
+      "https://www.bloomberg.com/news/articles/2006-05-30/the-world-according-to-triz"
+    ]
+  },
+  {
     "id": "kt:truth-in-negotiations-act",
     "title": "Truth in Negotiations Act",
     "aliases": [
