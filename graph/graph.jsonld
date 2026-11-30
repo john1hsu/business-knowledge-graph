@@ -15830,6 +15830,90 @@
       ]
     },
     {
+      "@id": "kt:delegation",
+      "@type": "kto:Practice",
+      "skos:prefLabel": "Delegation: Assigning Authority, Responsibility and Accountability to Subordinates",
+      "skos:definition": "The managerial practice of assigning tasks together with the authority and responsibility to carry them out to people lower in the chain of command, while the delegating manager remains accountable for the outcome. It trades the manager's control for subordinates' initiative, time savings and the use of local knowledge.",
+      "kto:domain": "leadership-and-management",
+      "dcterms:created": "2026-11-30",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "7.4 Authority—Establishing Organizational Relationships",
+          "dcterms:publisher": "OpenStax (Introduction to Business 2e)",
+          "schema:url": "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Formal and Real Authority in Organizations",
+          "dcterms:publisher": "Journal of Political Economy 105(1), 1997 (via UCL Discovery)",
+          "schema:url": "https://discovery.ucl.ac.uk/17678/",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "The Organization of Firms across Countries",
+          "dcterms:publisher": "Quarterly Journal of Economics, 2012 (author copy, Harvard)",
+          "schema:url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rsadun/files/the_organization_of_firms_across_countries.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Management Time: Who's Got the Monkey?",
+          "dcterms:publisher": "Harvard Business Review (HBR Store reprint 99609)",
+          "schema:url": "https://store.hbr.org/product/management-time-who-s-got-the-monkey/99609",
+          "kto:sourceType": "practitioner-journal"
+        },
+        {
+          "dcterms:title": "UB research on how employees perceive delegation (Norris, Lemoine and Ghahremani)",
+          "dcterms:publisher": "University at Buffalo (UBNow), 2021",
+          "schema:url": "https://www.buffalo.edu/ubnow/stories/2021/08/lemoine-delegation.html",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/leadership-and-management/delegation.md",
+      "skos:altLabel": [
+        "delegation of authority",
+        "managerial delegation",
+        "delegating"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:management"
+        },
+        {
+          "@id": "kt:organizational-structure"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:decision-rights"
+        },
+        {
+          "@id": "kt:span-of-control"
+        },
+        {
+          "@id": "kt:centralization-and-decentralization"
+        },
+        {
+          "@id": "kt:principal-agent-problem"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:agency-costs"
+        },
+        {
+          "@id": "kt:organizational-trust"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:laissez-faire-leadership"
+        },
+        {
+          "@id": "kt:micromanagement"
+        }
+      ]
+    },
+    {
       "@id": "kt:frederick-winslow-taylor",
       "@type": "kto:Person",
       "skos:prefLabel": "Frederick Winslow Taylor: Engineer and Founder of Scientific Management",

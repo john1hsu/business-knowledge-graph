@@ -6,13 +6,13 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 |---|---|
 | `kt:marketing-strategy` | `kt:customer-relationship-management`, `kt:marketing-mix`, `kt:marketing`, `kt:relationship-marketing`, `kt:segmentation-targeting-positioning` |
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
+| `kt:organizational-structure` | `kt:decision-rights`, `kt:delegation`, `kt:span-of-control`, `kt:centralization-and-decentralization` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
 | `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique`, `kt:triz` |
 | `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory` |
 | `kt:creating-shared-value` | `kt:corporate-social-responsibility`, `kt:base-of-the-pyramid`, `kt:michael-porter` |
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
-| `kt:delegation` | `kt:decision-rights`, `kt:span-of-control`, `kt:centralization-and-decentralization` |
 | `kt:dodd-frank-act` | `kt:sarbanes-oxley-act`, `kt:executive-compensation`, `kt:whistleblowing` |
 | `kt:internal-control-over-financial-reporting` | `kt:sarbanes-oxley-act`, `kt:audit-committee`, `kt:whistleblowing` |
 | `kt:jean-tirole` | `kt:two-sided-market`, `kt:industrial-organization`, `kt:oligopoly` |
@@ -20,7 +20,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:kiichiro-toyoda` | `kt:toyota-motor-corporation`, `kt:just-in-time`, `kt:taiichi-ohno` |
 | `kt:master-production-schedule` | `kt:bill-of-materials`, `kt:material-requirements-planning`, `kt:production-planning-and-control` |
 | `kt:matching-principle` | `kt:accrual-accounting`, `kt:gaap`, `kt:inventory-costing-methods` |
-| `kt:organizational-structure` | `kt:decision-rights`, `kt:span-of-control`, `kt:centralization-and-decentralization` |
 | `kt:service-dominant-logic` | `kt:value-proposition`, `kt:relationship-marketing`, `kt:services-marketing` |
 | `kt:strategic-positioning` | `kt:southwest-airlines`, `kt:benchmarking`, `kt:operational-effectiveness` |
 | `kt:technological-disruption` | `kt:blockbuster-decline`, `kt:kodak-decline`, `kt:netflix-business-model-shift` |
@@ -462,6 +461,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:kraft-heinz` | `kt:goodwill` |
 | `kt:kroger` | `kt:inventory-costing-methods` |
 | `kt:kurt-lewin` | `kt:change-management` |
+| `kt:laissez-faire-leadership` | `kt:delegation` |
 | `kt:larry-page` | `kt:google` |
 | `kt:law-of-one-price` | `kt:arbitrage` |
 | `kt:leader-member-exchange` | `kt:servant-leadership` |
@@ -508,6 +508,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:michael-l-tushman` | `kt:organizational-ambidexterity` |
 | `kt:michael-lanning` | `kt:value-proposition` |
 | `kt:microfinance` | `kt:base-of-the-pyramid` |
+| `kt:micromanagement` | `kt:delegation` |
 | `kt:microsoft` | `kt:revenue-recognition-asc-606` |
 | `kt:milton-friedman` | `kt:shareholder-primacy` |
 | `kt:minimum-efficient-scale` | `kt:economies-of-scale` |
@@ -544,6 +545,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:operations-strategy` | `kt:operations-management` |
 | `kt:organizational-culture-profile` | `kt:organizational-culture` |
 | `kt:organizational-memory` | `kt:organizational-learning` |
+| `kt:organizational-trust` | `kt:delegation` |
 | `kt:oskar-morgenstern` | `kt:game-theory-in-business` |
 | `kt:outcome-driven-innovation` | `kt:jobs-to-be-done` |
 | `kt:outsourcing` | `kt:vertical-integration` |

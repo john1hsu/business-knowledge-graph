@@ -2076,6 +2076,30 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/deferred-revenue> <https://github.com/john1hsu/business-knowledge-graph/ontology#exemplifiedBy> <https://github.com/john1hsu/business-knowledge-graph/id/salesforce> .
 <https://github.com/john1hsu/business-knowledge-graph/id/deferred-revenue> <https://github.com/john1hsu/business-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/business-knowledge-graph/id/ifrs> .
 <https://github.com/john1hsu/business-knowledge-graph/id/deferred-revenue> <https://github.com/john1hsu/business-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/business-knowledge-graph/id/revenue-recognition-asc-606> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://purl.org/dc/terms/created> "2026-11-30" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2000/01/rdf-schema#label> "Delegation: Assigning Authority, Responsibility and Accountability to Subordinates" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#altLabel> "delegating" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#altLabel> "delegation of authority" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#altLabel> "managerial delegation" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/management> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-structure> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#definition> "The managerial practice of assigning tasks together with the authority and responsibility to carry them out to people lower in the chain of command, while the delegating manager remains accountable for the outcome. It trades the manager's control for subordinates' initiative, time savings and the use of local knowledge." .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Delegation: Assigning Authority, Responsibility and Accountability to Subordinates" .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/centralization-and-decentralization> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/decision-rights> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/principal-agent-problem> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/span-of-control> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <https://github.com/john1hsu/business-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/business-knowledge-graph/id/laissez-faire-leadership> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <https://github.com/john1hsu/business-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/business-knowledge-graph/id/micromanagement> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <https://github.com/john1hsu/business-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/business-knowledge-graph/id/agency-costs> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <https://github.com/john1hsu/business-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-trust> .
+<https://github.com/john1hsu/business-knowledge-graph/id/delegation> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "leadership-and-management" .
 <https://github.com/john1hsu/business-knowledge-graph/id/delphi-method> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/business-knowledge-graph/id/delphi-method> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
 <https://github.com/john1hsu/business-knowledge-graph/id/delphi-method> <http://www.w3.org/2000/01/rdf-schema#label> "Delphi Method: Iterative Anonymous Expert Consensus" .
@@ -8773,6 +8797,31 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/deferred-revenue/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/deferred-revenue/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "consultancy" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/deferred-revenue/s6> <https://schema.org/url> "https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2021/fasb-asu-contract-assets-liabilities-revenue" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> <http://purl.org/dc/terms/publisher> "OpenStax (Introduction to Business 2e)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> <http://purl.org/dc/terms/title> "7.4 Authority—Establishing Organizational Relationships" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s1> <https://schema.org/url> "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> <http://purl.org/dc/terms/publisher> "Journal of Political Economy 105(1), 1997 (via UCL Discovery)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> <http://purl.org/dc/terms/title> "Formal and Real Authority in Organizations" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s2> <https://schema.org/url> "https://discovery.ucl.ac.uk/17678/" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> <http://purl.org/dc/terms/publisher> "Quarterly Journal of Economics, 2012 (author copy, Harvard)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> <http://purl.org/dc/terms/title> "The Organization of Firms across Countries" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s3> <https://schema.org/url> "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rsadun/files/the_organization_of_firms_across_countries.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> <http://purl.org/dc/terms/publisher> "Harvard Business Review (HBR Store reprint 99609)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> <http://purl.org/dc/terms/title> "Management Time: Who's Got the Monkey?" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "practitioner-journal" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s4> <https://schema.org/url> "https://store.hbr.org/product/management-time-who-s-got-the-monkey/99609" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> <http://purl.org/dc/terms/publisher> "University at Buffalo (UBNow), 2021" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> <http://purl.org/dc/terms/title> "UB research on how employees perceive delegation (Norris, Lemoine and Ghahremani)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/delegation/s5> <https://schema.org/url> "https://www.buffalo.edu/ubnow/stories/2021/08/lemoine-delegation.html" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/delphi-method/s1> <http://purl.org/dc/terms/publisher> "IDEAS/RePEc record of INFORMS article" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/delphi-method/s1> <http://purl.org/dc/terms/title> "An Experimental Application of the DELPHI Method to the Use of Experts (Management Science 9(3):458-467, 1963; DOI 10.1287/mnsc.9.3.458)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/delphi-method/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .

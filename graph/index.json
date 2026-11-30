@@ -1729,6 +1729,26 @@
     ]
   },
   {
+    "id": "kt:delegation",
+    "title": "Delegation: Assigning Authority, Responsibility and Accountability to Subordinates",
+    "aliases": [
+      "delegation of authority",
+      "managerial delegation",
+      "delegating"
+    ],
+    "type": "Practice",
+    "domain": "leadership-and-management",
+    "file": "articles/leadership-and-management/delegation.md",
+    "created": "2026-11-30",
+    "source_urls": [
+      "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships",
+      "https://discovery.ucl.ac.uk/17678/",
+      "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/rsadun/files/the_organization_of_firms_across_countries.pdf",
+      "https://store.hbr.org/product/management-time-who-s-got-the-monkey/99609",
+      "https://www.buffalo.edu/ubnow/stories/2021/08/lemoine-delegation.html"
+    ]
+  },
+  {
     "id": "kt:delphi-method",
     "title": "Delphi Method: Iterative Anonymous Expert Consensus",
     "aliases": [
