@@ -21,8 +21,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:master-production-schedule` | `kt:bill-of-materials`, `kt:material-requirements-planning`, `kt:production-planning-and-control` |
 | `kt:matching-principle` | `kt:accrual-accounting`, `kt:gaap`, `kt:inventory-costing-methods` |
 | `kt:service-dominant-logic` | `kt:value-proposition`, `kt:relationship-marketing`, `kt:services-marketing` |
+| `kt:signaling-theory` | `kt:pecking-order-theory`, `kt:share-repurchase`, `kt:information-asymmetry` |
 | `kt:strategic-positioning` | `kt:southwest-airlines`, `kt:benchmarking`, `kt:operational-effectiveness` |
 | `kt:technological-disruption` | `kt:blockbuster-decline`, `kt:kodak-decline`, `kt:netflix-business-model-shift` |
+| `kt:trade-off-theory-of-capital-structure` | `kt:capital-structure`, `kt:modigliani-miller-theorem`, `kt:pecking-order-theory` |
 | `kt:uk-corporate-governance-code` | `kt:cadbury-report`, `kt:corporate-governance`, `kt:independent-director` |
 | `kt:walter-shewhart` | `kt:pdca-cycle`, `kt:statistical-process-control`, `kt:w-edwards-deming` |
 | `kt:william-h-meckling` | `kt:agency-costs`, `kt:michael-c-jensen`, `kt:decision-rights` |
@@ -125,7 +127,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:organizational-ecology` | `kt:organization-theory`, `kt:corporate-decline` |
 | `kt:path-dependence` | `kt:exploration-and-exploitation-in-organizational-learning-1991`, `kt:network-effect` |
 | `kt:path-goal-theory` | `kt:contingency-theory-of-leadership`, `kt:situational-leadership` |
-| `kt:pecking-order-theory` | `kt:capital-structure`, `kt:modigliani-miller-theorem` |
 | `kt:private-equity` | `kt:leveraged-buyout`, `kt:venture-capital` |
 | `kt:problem-formulation` | `kt:structured-problem-solving`, `kt:wicked-problems` |
 | `kt:prospect-theory` | `kt:behavioral-finance`, `kt:decision-making` |
@@ -146,8 +147,8 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:servperf` | `kt:service-quality`, `kt:servqual` |
 | `kt:shareholder-activism` | `kt:blockbuster-decline`, `kt:procter-and-gamble` |
 | `kt:sherman-act` | `kt:standard-oil`, `kt:antitrust-law` |
-| `kt:signaling-theory` | `kt:share-repurchase`, `kt:information-asymmetry` |
 | `kt:sociology` | `kt:max-weber`, `kt:organization-theory` |
+| `kt:stewart-myers` | `kt:pecking-order-theory`, `kt:real-options` |
 | `kt:stretch-goals` | `kt:okrs`, `kt:goal-setting-theory` |
 | `kt:structure-conduct-performance-paradigm` | `kt:industrial-organization`, `kt:porters-five-forces` |
 | `kt:team-learning` | `kt:high-performance-teams`, `kt:psychological-safety` |
@@ -156,7 +157,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:theory-based-view` | `kt:hypothesis-driven-problem-solving`, `kt:lean-startup` |
 | `kt:theory-of-constraints` | `kt:material-requirements-planning`, `kt:production-planning-and-control` |
 | `kt:theory-of-the-firm` | `kt:contract-theory`, `kt:transaction-cost-economics` |
-| `kt:trade-off-theory-of-capital-structure` | `kt:capital-structure`, `kt:modigliani-miller-theorem` |
 | `kt:v-a-graicunas` | `kt:lyndall-urwick`, `kt:span-of-control` |
 | `kt:world-management-survey` | `kt:management`, `kt:centralization-and-decentralization` |
 | `kt:a-behavioral-theory-of-the-firm` | `kt:exploration-and-exploitation-in-organizational-learning-1991` |
@@ -260,6 +260,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:contestable-markets` | `kt:barriers-to-entry` |
 | `kt:continuous-improvement` | `kt:pdca-cycle` |
 | `kt:contracting-officers-representative` | `kt:contracting-officer` |
+| `kt:corporate-financing-and-investment-decisions-1984` | `kt:pecking-order-theory` |
 | `kt:corporate-moral-agency` | `kt:business-ethics` |
 | `kt:corporate-scandal` | `kt:enron-scandal` |
 | `kt:corporate-spin-off` | `kt:hewlett-packard` |
@@ -528,6 +529,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:new-empirical-industrial-organization` | `kt:industrial-organization` |
 | `kt:new-institutional-economics` | `kt:transaction-cost-economics` |
 | `kt:new-market-entry` | `kt:apple-iphone-launch` |
+| `kt:nicholas-majluf` | `kt:pecking-order-theory` |
 | `kt:nist-sp-800-171` | `kt:cybersecurity-maturity-model-certification` |
 | `kt:norman-dalkey` | `kt:delphi-method` |
 | `kt:not-invented-here-syndrome` | `kt:absorptive-capacity` |
@@ -680,7 +682,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:steve-blank` | `kt:customer-development` |
 | `kt:steve-jobs` | `kt:apple-inc` |
 | `kt:steve-wozniak` | `kt:apple-inc` |
-| `kt:stewart-myers` | `kt:real-options` |
 | `kt:strategic-business-unit` | `kt:bcg-growth-share-matrix` |
 | `kt:strategic-decision-making` | `kt:devils-advocacy` |
 | `kt:strategic-management-a-stakeholder-approach` | `kt:stakeholder-theory` |

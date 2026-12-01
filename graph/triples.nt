@@ -5314,6 +5314,33 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/pdca-cycle> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/lean-startup> .
 <https://github.com/john1hsu/business-knowledge-graph/id/pdca-cycle> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/w-edwards-deming> .
 <https://github.com/john1hsu/business-knowledge-graph/id/pdca-cycle> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/walter-shewhart> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://purl.org/dc/terms/created> "2026-12-01" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2000/01/rdf-schema#label> "Pecking Order Theory: Myers and Majluf's Financing Hierarchy" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "financing hierarchy" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "pecking order hypothesis" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "pecking order model of capital structure" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "pecking order theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/capital-structure> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/corporate-finance> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#definition> "A theory of corporate financing, introduced by Stewart Myers and Nicholas Majluf in 1984, holding that because managers know more than outside investors, firms fund investment first from internal cash, then from safe debt, and issue new equity only as a last resort, so leverage reflects accumulated financing needs rather than a target ratio." .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pecking Order Theory: Myers and Majluf's Financing Hierarchy" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/agency-costs> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/dividend-policy> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/modigliani-miller-theorem> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/signaling-theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/business-knowledge-graph/id/trade-off-theory-of-capital-structure> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/business-knowledge-graph/id/nicholas-majluf> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/business-knowledge-graph/id/stewart-myers> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/business-knowledge-graph/id/information-asymmetry> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "corporate-finance" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/adverse-selection> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/business-knowledge-graph/id/corporate-financing-and-investment-decisions-1984> .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://www.w3.org/2000/01/rdf-schema#label> "Performance Management: Planning, Appraising and Developing Employee Performance" .
@@ -12397,6 +12424,31 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pdca-cycle/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pdca-cycle/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "practitioner-journal" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pdca-cycle/s6> <https://schema.org/url> "https://sloanreview.mit.edu/article/problem-solving-by-design" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> <http://purl.org/dc/terms/title> "Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have (NBER Working Paper 1396)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s1> <https://schema.org/url> "https://www.nber.org/papers/w1396" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> <http://purl.org/dc/terms/title> "Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have (full text, July 1984)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s2> <https://schema.org/url> "https://www.nber.org/papers/w1396.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> <http://purl.org/dc/terms/title> "Testing Static Trade-off against Pecking Order Models of Capital Structure (NBER Working Paper 4722)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s3> <https://schema.org/url> "https://www.nber.org/papers/w4722.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> <http://purl.org/dc/terms/publisher> "SSRN (working paper; published in Journal of Financial Economics 67(2), 2003)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> <http://purl.org/dc/terms/title> "Testing the Pecking Order Theory of Capital Structure" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s4> <https://schema.org/url> "https://papers.ssrn.com/abstract=243138" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <http://purl.org/dc/terms/publisher> "Journal of Financial Economics 95, 2010 (author copy, Wharton)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <http://purl.org/dc/terms/title> "The pecking order, debt capacity, and information asymmetry" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <https://schema.org/url> "https://finance.wharton.upenn.edu/~mrrobert/resources/Publications/PeckingOrderJFE2010.pdf" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://purl.org/dc/terms/publisher> "U.S. Office of Personnel Management" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://purl.org/dc/terms/title> "Performance Management: Overview & History" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .

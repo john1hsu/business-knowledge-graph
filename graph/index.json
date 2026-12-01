@@ -4446,6 +4446,27 @@
     ]
   },
   {
+    "id": "kt:pecking-order-theory",
+    "title": "Pecking Order Theory: Myers and Majluf's Financing Hierarchy",
+    "aliases": [
+      "pecking order theory",
+      "pecking order hypothesis",
+      "pecking order model of capital structure",
+      "financing hierarchy"
+    ],
+    "type": "Theory",
+    "domain": "corporate-finance",
+    "file": "articles/corporate-finance/pecking-order-theory.md",
+    "created": "2026-12-01",
+    "source_urls": [
+      "https://www.nber.org/papers/w1396",
+      "https://www.nber.org/papers/w1396.pdf",
+      "https://www.nber.org/papers/w4722.pdf",
+      "https://papers.ssrn.com/abstract=243138",
+      "https://finance.wharton.upenn.edu/~mrrobert/resources/Publications/PeckingOrderJFE2010.pdf"
+    ]
+  },
+  {
     "id": "kt:performance-management",
     "title": "Performance Management: Planning, Appraising and Developing Employee Performance",
     "aliases": [

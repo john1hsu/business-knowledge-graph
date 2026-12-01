@@ -11547,6 +11547,103 @@
       ]
     },
     {
+      "@id": "kt:pecking-order-theory",
+      "@type": "kto:Theory",
+      "skos:prefLabel": "Pecking Order Theory: Myers and Majluf's Financing Hierarchy",
+      "skos:definition": "A theory of corporate financing, introduced by Stewart Myers and Nicholas Majluf in 1984, holding that because managers know more than outside investors, firms fund investment first from internal cash, then from safe debt, and issue new equity only as a last resort, so leverage reflects accumulated financing needs rather than a target ratio.",
+      "kto:domain": "corporate-finance",
+      "dcterms:created": "2026-12-01",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have (NBER Working Paper 1396)",
+          "dcterms:publisher": "National Bureau of Economic Research",
+          "schema:url": "https://www.nber.org/papers/w1396",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Corporate Financing and Investment Decisions When Firms Have Information That Investors Do Not Have (full text, July 1984)",
+          "dcterms:publisher": "National Bureau of Economic Research",
+          "schema:url": "https://www.nber.org/papers/w1396.pdf",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Testing Static Trade-off against Pecking Order Models of Capital Structure (NBER Working Paper 4722)",
+          "dcterms:publisher": "National Bureau of Economic Research",
+          "schema:url": "https://www.nber.org/papers/w4722.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Testing the Pecking Order Theory of Capital Structure",
+          "dcterms:publisher": "SSRN (working paper; published in Journal of Financial Economics 67(2), 2003)",
+          "schema:url": "https://papers.ssrn.com/abstract=243138",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The pecking order, debt capacity, and information asymmetry",
+          "dcterms:publisher": "Journal of Financial Economics 95, 2010 (author copy, Wharton)",
+          "schema:url": "https://finance.wharton.upenn.edu/~mrrobert/resources/Publications/PeckingOrderJFE2010.pdf",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/corporate-finance/pecking-order-theory.md",
+      "skos:altLabel": [
+        "pecking order theory",
+        "pecking order hypothesis",
+        "pecking order model of capital structure",
+        "financing hierarchy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:capital-structure"
+        },
+        {
+          "@id": "kt:corporate-finance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:modigliani-miller-theorem"
+        },
+        {
+          "@id": "kt:dividend-policy"
+        },
+        {
+          "@id": "kt:agency-costs"
+        },
+        {
+          "@id": "kt:signaling-theory"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:stewart-myers"
+        },
+        {
+          "@id": "kt:nicholas-majluf"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:corporate-financing-and-investment-decisions-1984"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:information-asymmetry"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:adverse-selection"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:trade-off-theory-of-capital-structure"
+        }
+      ]
+    },
+    {
       "@id": "kt:real-options",
       "@type": "kto:Framework",
       "skos:prefLabel": "Real Options: Valuing Managerial Flexibility in Capital Investment",
