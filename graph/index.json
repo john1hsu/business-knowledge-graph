@@ -4378,6 +4378,28 @@
     ]
   },
   {
+    "id": "kt:organizational-structure",
+    "title": "Organizational Structure: How Work, Authority and Coordination Are Arranged",
+    "aliases": [
+      "organisational structure",
+      "organization structure",
+      "formal organizational structure",
+      "structural forms",
+      "functional divisional and matrix structures"
+    ],
+    "type": "Concept",
+    "domain": "organizational-behavior",
+    "file": "articles/organizational-behavior/organizational-structure.md",
+    "created": "2026-12-02",
+    "source_urls": [
+      "https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design",
+      "https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures",
+      "https://openstax.org/books/introduction-business/pages/7-1-building-organizational-structures",
+      "https://ideas.repec.org/a/inm/ormnsc/v26y1980i3p322-341.html",
+      "https://eprints.whiterose.ac.uk/id/eprint/79455/1/Chandler"
+    ]
+  },
+  {
     "id": "kt:overconfidence-bias",
     "title": "Overconfidence Bias: Overestimation, Overplacement and Overprecision",
     "aliases": [

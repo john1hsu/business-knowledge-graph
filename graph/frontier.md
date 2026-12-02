@@ -5,12 +5,11 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:marketing-strategy` | `kt:customer-relationship-management`, `kt:marketing-mix`, `kt:marketing`, `kt:relationship-marketing`, `kt:segmentation-targeting-positioning` |
+| `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory`, `kt:organizational-structure` |
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
-| `kt:organizational-structure` | `kt:decision-rights`, `kt:delegation`, `kt:span-of-control`, `kt:centralization-and-decentralization` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
 | `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique`, `kt:triz` |
-| `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory` |
 | `kt:creating-shared-value` | `kt:corporate-social-responsibility`, `kt:base-of-the-pyramid`, `kt:michael-porter` |
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
 | `kt:dodd-frank-act` | `kt:sarbanes-oxley-act`, `kt:executive-compensation`, `kt:whistleblowing` |
@@ -116,6 +115,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:merton-miller` | `kt:dividend-policy`, `kt:modigliani-miller-theorem` |
 | `kt:motivation-hygiene-theory` | `kt:employee-motivation`, `kt:j-richard-hackman` |
 | `kt:motorola` | `kt:malcolm-baldrige-national-quality-award`, `kt:six-sigma` |
+| `kt:multidivisional-form` | `kt:general-motors`, `kt:organizational-structure` |
 | `kt:netflix` | `kt:blockbuster-decline`, `kt:aggregation-theory` |
 | `kt:new-public-management` | `kt:public-administration`, `kt:public-value` |
 | `kt:nyse-corporate-governance-listing-standards` | `kt:board-of-directors`, `kt:independent-director` |
@@ -497,6 +497,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:maslows-hierarchy-of-needs` | `kt:employee-motivation` |
 | `kt:mass-marketing` | `kt:segmentation-targeting-positioning` |
 | `kt:material-requirements-planning-1975` | `kt:material-requirements-planning` |
+| `kt:matrix-organization` | `kt:organizational-structure` |
 | `kt:mcdonalds` | `kt:business-format-franchising` |
 | `kt:measure-costs-right-make-the-right-decisions-1988` | `kt:activity-based-costing` |
 | `kt:media-industry` | `kt:advertising-supported-business-model` |
@@ -519,7 +520,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:monopolistic-competition` | `kt:oligopoly` |
 | `kt:motivation` | `kt:goal-setting-theory` |
 | `kt:multichannel-retailing` | `kt:cannibalization` |
-| `kt:multidivisional-form` | `kt:general-motors` |
 | `kt:multifactor-leadership-questionnaire` | `kt:transformational-leadership` |
 | `kt:mutually-exclusive-events` | `kt:mece-principle` |
 | `kt:nash-equilibrium` | `kt:game-theory-in-business` |

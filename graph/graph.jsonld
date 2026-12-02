@@ -24819,6 +24819,107 @@
       ]
     },
     {
+      "@id": "kt:organizational-structure",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Organizational Structure: How Work, Authority and Coordination Are Arranged",
+      "skos:definition": "The formal system that divides an organization's work into jobs and units, groups those units (by function, product, customer, process or geography, or in a matrix or network), and sets the lines of authority and coordination that connect them. It is usually drawn as an organization chart and ranges from tall, mechanistic bureaucracies to flat, organic and team-based forms.",
+      "kto:domain": "organizational-behavior",
+      "dcterms:created": "2026-12-02",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "10.1 Organizational Structures and Design",
+          "dcterms:publisher": "OpenStax (Principles of Management, Bright and Cortes, 2019)",
+          "schema:url": "https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "4.3 Organizational Designs and Structures",
+          "dcterms:publisher": "OpenStax (Principles of Management, Bright and Cortes, 2019)",
+          "schema:url": "https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "7.1 Building Organizational Structures",
+          "dcterms:publisher": "OpenStax (Introduction to Business, Gitman et al., 2018)",
+          "schema:url": "https://openstax.org/books/introduction-business/pages/7-1-building-organizational-structures",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Structure in 5's: A Synthesis of the Research on Organization Design (Management Science 26(3), 1980: 322-341; doi:10.1287/mnsc.26.3.322)",
+          "dcterms:publisher": "INFORMS, Management Science (record via RePEc IDEAS)",
+          "schema:url": "https://ideas.repec.org/a/inm/ormnsc/v26y1980i3p322-341.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Revisiting Chandler on the theory of the firm (in Handbook on the Economics and Theory of the Firm, Edward Elgar, 2012: 297-307)",
+          "dcterms:publisher": "White Rose eprints (University of Leeds, Sheffield and York repository)",
+          "schema:url": "https://eprints.whiterose.ac.uk/id/eprint/79455/1/Chandler",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/organizational-behavior/organizational-structure.md",
+      "skos:altLabel": [
+        "organisational structure",
+        "organization structure",
+        "formal organizational structure",
+        "structural forms",
+        "functional divisional and matrix structures"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:span-of-control"
+        },
+        {
+          "@id": "kt:centralization-and-decentralization"
+        },
+        {
+          "@id": "kt:decision-rights"
+        },
+        {
+          "@id": "kt:delegation"
+        },
+        {
+          "@id": "kt:corporate-strategy"
+        },
+        {
+          "@id": "kt:transaction-cost-economics"
+        }
+      ],
+      "kto:studiedIn": [
+        {
+          "@id": "kt:organization-theory"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:max-weber"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:multidivisional-form"
+        },
+        {
+          "@id": "kt:matrix-organization"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:contingency-theory"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:procter-and-gamble"
+        }
+      ]
+    },
+    {
       "@id": "kt:overconfidence-bias",
       "@type": "kto:Concept",
       "skos:prefLabel": "Overconfidence Bias: Overestimation, Overplacement and Overprecision",
