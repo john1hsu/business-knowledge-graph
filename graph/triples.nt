@@ -2726,6 +2726,34 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/exploration-and-exploitation-in-organizational-learning-1991> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "innovation-and-entrepreneurship" .
 <https://github.com/john1hsu/business-knowledge-graph/id/exploration-and-exploitation-in-organizational-learning-1991> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-ambidexterity> .
 <https://github.com/john1hsu/business-knowledge-graph/id/exploration-and-exploitation-in-organizational-learning-1991> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/a-behavioral-theory-of-the-firm> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://purl.org/dc/terms/created> "2026-12-03" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Regulation> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2000/01/rdf-schema#label> "False Claims Act: Treble Damages and Qui Tam Suits Against Contractor Fraud" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#altLabel> "31 U.S.C. 3729-3733" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#altLabel> "FCA" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#altLabel> "False Claims Act" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#altLabel> "qui tam statute" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/anti-fraud-enforcement> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/public-procurement> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#definition> "The principal US civil statute for recovering money lost to fraud on federal programs and contracts, 31 U.S.C. 3729-3733, which imposes treble damages plus per-claim penalties and lets private whistleblowers (relators) sue on the government's behalf for a share of the recovery." .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#prefLabel> "False Claims Act: Treble Damages and Qui Tam Suits Against Contractor Fraud" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/corporate-compliance> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/cost-plus-contract> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/cybersecurity-maturity-model-certification> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/government-contract-types> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/truth-in-negotiations-act> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/whistleblowing> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <https://github.com/john1hsu/business-knowledge-graph/ontology#appliesTo> <https://github.com/john1hsu/business-knowledge-graph/id/medicare> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <https://github.com/john1hsu/business-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/business-knowledge-graph/id/private-attorney-general> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "government-contracting-and-public-sector" .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/moral-hazard> .
+<https://github.com/john1hsu/business-knowledge-graph/id/false-claims-act> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/principal-agent-problem> .
 <https://github.com/john1hsu/business-knowledge-graph/id/fasb-conceptual-framework> <http://purl.org/dc/terms/created> "2026-10-30" .
 <https://github.com/john1hsu/business-knowledge-graph/id/fasb-conceptual-framework> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Framework> .
 <https://github.com/john1hsu/business-knowledge-graph/id/fasb-conceptual-framework> <http://www.w3.org/2000/01/rdf-schema#label> "FASB Conceptual Framework" .
@@ -9548,6 +9576,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/exploration-and-exploitation-in-organizational-learning-1991/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/exploration-and-exploitation-in-organizational-learning-1991/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/exploration-and-exploitation-in-organizational-learning-1991/s5> <https://schema.org/url> "https://stanford.io/38wkQRL" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> <http://purl.org/dc/terms/publisher> "US Department of Justice, Civil Division" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> <http://purl.org/dc/terms/title> "The False Claims Act" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s1> <https://schema.org/url> "https://justice.gov/civil/false-claims-act" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> <http://purl.org/dc/terms/publisher> "Legal Information Institute, Cornell Law School (text of the US Code)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> <http://purl.org/dc/terms/title> "31 U.S. Code § 3730 - Civil actions for false claims" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s2> <https://schema.org/url> "https://www.law.cornell.edu/uscode/text/31/3730" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> <http://purl.org/dc/terms/publisher> "US Department of Justice, Office of Public Affairs" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> <http://purl.org/dc/terms/title> "False Claims Act Settlements and Judgments Exceed $6.8B in Fiscal Year 2025" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s3> <https://schema.org/url> "https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> <http://purl.org/dc/terms/publisher> "The Review of Economics and Statistics 107(5), 2025 (Jetson Leder-Luis)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> <http://purl.org/dc/terms/title> "Can Whistleblowers Root Out Public Expenditure Fraud? Evidence from Medicare" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s4> <https://schema.org/url> "https://sites.bu.edu/jetson/files/2025/09/FCA_Restat.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> <http://purl.org/dc/terms/publisher> "Stanford Law School (David Freeman Engstrom, 112 Columbia Law Review 1244, 2012)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> <http://purl.org/dc/terms/title> "Harnessing the Private Attorney General: Evidence from Qui Tam Litigation" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s5> <https://schema.org/url> "https://law.stanford.edu/publications/harnessing-the-private-attorney-general-evidence-from-qui-tam-litigation/" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> <http://purl.org/dc/terms/publisher> "Mayer Brown" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> <http://purl.org/dc/terms/title> "Eleventh Circuit Holds That the False Claims Act's Qui Tam Provisions Do Not Violate the Appointments Clause" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "organization" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/false-claims-act/s6> <https://schema.org/url> "https://www.mayerbrown.com/en/insights/publications/2026/09/eleventh-circuit-holds-that-the-false-claim-acts-qui-tam-provisions-do-not-violate-the-appointments-clause" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/fasb-conceptual-framework/s1> <http://purl.org/dc/terms/publisher> "Financial Accounting Standards Board" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/fasb-conceptual-framework/s1> <http://purl.org/dc/terms/title> "Statement of Financial Accounting Concepts No. 8, Chapter 1: The Objective of General Purpose Financial Reporting (As Amended)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/fasb-conceptual-framework/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .

@@ -12601,6 +12601,105 @@
       ]
     },
     {
+      "@id": "kt:false-claims-act",
+      "@type": "kto:Regulation",
+      "skos:prefLabel": "False Claims Act: Treble Damages and Qui Tam Suits Against Contractor Fraud",
+      "skos:definition": "The principal US civil statute for recovering money lost to fraud on federal programs and contracts, 31 U.S.C. 3729-3733, which imposes treble damages plus per-claim penalties and lets private whistleblowers (relators) sue on the government's behalf for a share of the recovery.",
+      "kto:domain": "government-contracting-and-public-sector",
+      "dcterms:created": "2026-12-03",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The False Claims Act",
+          "dcterms:publisher": "US Department of Justice, Civil Division",
+          "schema:url": "https://justice.gov/civil/false-claims-act",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "31 U.S. Code § 3730 - Civil actions for false claims",
+          "dcterms:publisher": "Legal Information Institute, Cornell Law School (text of the US Code)",
+          "schema:url": "https://www.law.cornell.edu/uscode/text/31/3730",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "False Claims Act Settlements and Judgments Exceed $6.8B in Fiscal Year 2025",
+          "dcterms:publisher": "US Department of Justice, Office of Public Affairs",
+          "schema:url": "https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Can Whistleblowers Root Out Public Expenditure Fraud? Evidence from Medicare",
+          "dcterms:publisher": "The Review of Economics and Statistics 107(5), 2025 (Jetson Leder-Luis)",
+          "schema:url": "https://sites.bu.edu/jetson/files/2025/09/FCA_Restat.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Harnessing the Private Attorney General: Evidence from Qui Tam Litigation",
+          "dcterms:publisher": "Stanford Law School (David Freeman Engstrom, 112 Columbia Law Review 1244, 2012)",
+          "schema:url": "https://law.stanford.edu/publications/harnessing-the-private-attorney-general-evidence-from-qui-tam-litigation/",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Eleventh Circuit Holds That the False Claims Act's Qui Tam Provisions Do Not Violate the Appointments Clause",
+          "dcterms:publisher": "Mayer Brown",
+          "schema:url": "https://www.mayerbrown.com/en/insights/publications/2026/09/eleventh-circuit-holds-that-the-false-claim-acts-qui-tam-provisions-do-not-violate-the-appointments-clause",
+          "kto:sourceType": "organization"
+        }
+      ],
+      "kto:file": "articles/government-contracting-and-public-sector/false-claims-act.md",
+      "skos:altLabel": [
+        "False Claims Act",
+        "FCA",
+        "qui tam statute",
+        "31 U.S.C. 3729-3733"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:public-procurement"
+        },
+        {
+          "@id": "kt:anti-fraud-enforcement"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:whistleblowing"
+        },
+        {
+          "@id": "kt:government-contract-types"
+        },
+        {
+          "@id": "kt:cost-plus-contract"
+        },
+        {
+          "@id": "kt:truth-in-negotiations-act"
+        },
+        {
+          "@id": "kt:cybersecurity-maturity-model-certification"
+        },
+        {
+          "@id": "kt:corporate-compliance"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:moral-hazard"
+        },
+        {
+          "@id": "kt:principal-agent-problem"
+        }
+      ],
+      "kto:appliesTo": [
+        {
+          "@id": "kt:medicare"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:private-attorney-general"
+        }
+      ]
+    },
+    {
       "@id": "kt:federal-acquisition-regulation",
       "@type": "kto:Regulation",
       "skos:prefLabel": "Federal Acquisition Regulation",
