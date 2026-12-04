@@ -3931,6 +3931,28 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/j-richard-hackman> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/job-characteristics-model> .
 <https://github.com/john1hsu/business-knowledge-graph/id/j-richard-hackman> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/job-enrichment> .
 <https://github.com/john1hsu/business-knowledge-graph/id/j-richard-hackman> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/team-effectiveness> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://purl.org/dc/terms/created> "2026-12-04" .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Person> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2000/01/rdf-schema#label> "Jean Tirole" .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#altLabel> "Jean Marcel Tirole" .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/contract-theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/industrial-organization> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#definition> "French economist at the Toulouse School of Economics who received the 2014 Nobel memorial prize in economics for his analysis of market power and regulation; his work with Jean-Jacques Laffont on regulatory contracts and with Jean-Charles Rochet on two-sided platforms showed that competition policy has to be tailored industry by industry." .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#prefLabel> "Jean Tirole" .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/antitrust-law> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/bengt-holmstrom> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/oligopoly> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/public-procurement> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "managerial-economics" .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/price-cap-regulation> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/two-sided-market> .
+<https://github.com/john1hsu/business-knowledge-graph/id/jean-tirole> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/eric-maskin> .
 <https://github.com/john1hsu/business-knowledge-graph/id/jobs-to-be-done> <http://purl.org/dc/terms/created> "2026-11-10" .
 <https://github.com/john1hsu/business-knowledge-graph/id/jobs-to-be-done> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Theory> .
 <https://github.com/john1hsu/business-knowledge-graph/id/jobs-to-be-done> <http://www.w3.org/2000/01/rdf-schema#label> "Jobs to Be Done" .
@@ -10941,6 +10963,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/j-richard-hackman/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/j-richard-hackman/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/j-richard-hackman/s5> <https://schema.org/url> "https://iml.esm.rochester.edu/polyphonic-archive/article/in-memoriam-richard-hackman-1940-2013/" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> <http://purl.org/dc/terms/publisher> "The Nobel Prize (NobelPrize.org)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> <http://purl.org/dc/terms/title> "Jean Tirole: Biographical" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s1> <https://schema.org/url> "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/biographical/" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> <http://purl.org/dc/terms/publisher> "The Royal Swedish Academy of Sciences, via NobelPrize.org" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> <http://purl.org/dc/terms/title> "Popular information: The Prize in Economic Sciences 2014" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s2> <https://schema.org/url> "https://nobelprize.org/prizes/economic-sciences/2014/popular-information" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica (Britannica Money)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> <http://purl.org/dc/terms/title> "Jean Tirole" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "encyclopedia" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s3> <https://schema.org/url> "https://www.britannica.com/money/Jean-Tirole" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> <http://purl.org/dc/terms/publisher> "Journal of the European Economic Association 1(4), 2003, via EconPapers" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> <http://purl.org/dc/terms/title> "Platform Competition in Two-Sided Markets (RePEc record)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s4> <https://schema.org/url> "https://econpapers.repec.org/RePEc:tpr:jeurec:v:1:y:2003:i:4:p:990-1029" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> <http://purl.org/dc/terms/publisher> "The MIT Press, 1993, via IDEAS/RePEc" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> <http://purl.org/dc/terms/title> "A Theory of Incentives in Procurement and Regulation (RePEc record)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s5> <https://schema.org/url> "https://ideas.repec.org/b/mtp/titles/0262121743.html" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> <http://purl.org/dc/terms/publisher> "Knowledge at Wharton, The Wharton School" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> <http://purl.org/dc/terms/title> "And the Nobel Prize in Economics Goes to: Jean Tirole, the Giant Tamer" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/jean-tirole/s6> <https://schema.org/url> "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/nobel-prize-winner-jean-tirole-the-giant-tamer/" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/jobs-to-be-done/s1> <http://purl.org/dc/terms/publisher> "Harvard Business School Publishing (hosted by Texas A&M Ellison Chair)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/jobs-to-be-done/s1> <http://purl.org/dc/terms/title> "Integrating Around the Job to Be Done (HBS Module Note 9-611-004, rev. 2020)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/jobs-to-be-done/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .

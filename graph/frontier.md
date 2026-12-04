@@ -14,7 +14,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
 | `kt:dodd-frank-act` | `kt:sarbanes-oxley-act`, `kt:executive-compensation`, `kt:whistleblowing` |
 | `kt:internal-control-over-financial-reporting` | `kt:sarbanes-oxley-act`, `kt:audit-committee`, `kt:whistleblowing` |
-| `kt:jean-tirole` | `kt:two-sided-market`, `kt:industrial-organization`, `kt:oligopoly` |
 | `kt:kaoru-ishikawa` | `kt:ishikawa-diagram`, `kt:joseph-juran`, `kt:total-quality-management` |
 | `kt:kiichiro-toyoda` | `kt:toyota-motor-corporation`, `kt:just-in-time`, `kt:taiichi-ohno` |
 | `kt:master-production-schedule` | `kt:bill-of-materials`, `kt:material-requirements-planning`, `kt:production-planning-and-control` |
@@ -332,6 +331,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:entrenchment-index` | `kt:corporate-governance` |
 | `kt:entrepreneurial-finance` | `kt:venture-capital` |
 | `kt:entrepreneurship` | `kt:effectuation` |
+| `kt:eric-maskin` | `kt:jean-tirole` |
 | `kt:eric-ries` | `kt:lean-startup` |
 | `kt:escalation-of-commitment` | `kt:decision-making` |
 | `kt:esg-ratings` | `kt:esg` |
@@ -578,6 +578,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:predators-and-prey-a-new-ecology-of-competition-1993` | `kt:business-ecosystem` |
 | `kt:predatory-pricing` | `kt:standard-oil` |
 | `kt:premature-scaling` | `kt:product-market-fit` |
+| `kt:price-cap-regulation` | `kt:jean-tirole` |
 | `kt:price-skimming` | `kt:pricing-strategy` |
 | `kt:principles-of-economics-marshall` | `kt:price-elasticity` |
 | `kt:prison-privatization` | `kt:contract-theory` |

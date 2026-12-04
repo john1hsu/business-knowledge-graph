@@ -3279,6 +3279,25 @@
     ]
   },
   {
+    "id": "kt:jean-tirole",
+    "title": "Jean Tirole",
+    "aliases": [
+      "Jean Marcel Tirole"
+    ],
+    "type": "Person",
+    "domain": "managerial-economics",
+    "file": "articles/managerial-economics/jean-tirole.md",
+    "created": "2026-12-04",
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/biographical/",
+      "https://nobelprize.org/prizes/economic-sciences/2014/popular-information",
+      "https://www.britannica.com/money/Jean-Tirole",
+      "https://econpapers.repec.org/RePEc:tpr:jeurec:v:1:y:2003:i:4:p:990-1029",
+      "https://ideas.repec.org/b/mtp/titles/0262121743.html",
+      "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/nobel-prize-winner-jean-tirole-the-giant-tamer/"
+    ]
+  },
+  {
     "id": "kt:jobs-to-be-done",
     "title": "Jobs to Be Done",
     "aliases": [

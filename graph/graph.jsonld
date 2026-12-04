@@ -18786,6 +18786,91 @@
       ]
     },
     {
+      "@id": "kt:jean-tirole",
+      "@type": "kto:Person",
+      "skos:prefLabel": "Jean Tirole",
+      "skos:definition": "French economist at the Toulouse School of Economics who received the 2014 Nobel memorial prize in economics for his analysis of market power and regulation; his work with Jean-Jacques Laffont on regulatory contracts and with Jean-Charles Rochet on two-sided platforms showed that competition policy has to be tailored industry by industry.",
+      "kto:domain": "managerial-economics",
+      "dcterms:created": "2026-12-04",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Jean Tirole: Biographical",
+          "dcterms:publisher": "The Nobel Prize (NobelPrize.org)",
+          "schema:url": "https://www.nobelprize.org/prizes/economic-sciences/2014/tirole/biographical/",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Popular information: The Prize in Economic Sciences 2014",
+          "dcterms:publisher": "The Royal Swedish Academy of Sciences, via NobelPrize.org",
+          "schema:url": "https://nobelprize.org/prizes/economic-sciences/2014/popular-information",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Jean Tirole",
+          "dcterms:publisher": "Encyclopaedia Britannica (Britannica Money)",
+          "schema:url": "https://www.britannica.com/money/Jean-Tirole",
+          "kto:sourceType": "encyclopedia"
+        },
+        {
+          "dcterms:title": "Platform Competition in Two-Sided Markets (RePEc record)",
+          "dcterms:publisher": "Journal of the European Economic Association 1(4), 2003, via EconPapers",
+          "schema:url": "https://econpapers.repec.org/RePEc:tpr:jeurec:v:1:y:2003:i:4:p:990-1029",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "A Theory of Incentives in Procurement and Regulation (RePEc record)",
+          "dcterms:publisher": "The MIT Press, 1993, via IDEAS/RePEc",
+          "schema:url": "https://ideas.repec.org/b/mtp/titles/0262121743.html",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "And the Nobel Prize in Economics Goes to: Jean Tirole, the Giant Tamer",
+          "dcterms:publisher": "Knowledge at Wharton, The Wharton School",
+          "schema:url": "https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/nobel-prize-winner-jean-tirole-the-giant-tamer/",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/managerial-economics/jean-tirole.md",
+      "skos:altLabel": [
+        "Jean Marcel Tirole"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:industrial-organization"
+        },
+        {
+          "@id": "kt:contract-theory"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:oligopoly"
+        },
+        {
+          "@id": "kt:bengt-holmstrom"
+        },
+        {
+          "@id": "kt:public-procurement"
+        },
+        {
+          "@id": "kt:antitrust-law"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:eric-maskin"
+        }
+      ],
+      "kto:influenced": [
+        {
+          "@id": "kt:two-sided-market"
+        },
+        {
+          "@id": "kt:price-cap-regulation"
+        }
+      ]
+    },
+    {
       "@id": "kt:microeconomics",
       "@type": "kto:Field",
       "skos:prefLabel": "Microeconomics: How Households and Firms Allocate Scarce Resources Through Markets and Prices",
