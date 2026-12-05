@@ -349,6 +349,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/andrew-van-de-ven> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/nominal-group-technique> .
 <https://github.com/john1hsu/business-knowledge-graph/id/andrew-van-de-ven> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/process-theories-of-organizational-change> .
 <https://github.com/john1hsu/business-knowledge-graph/id/andrew-van-de-ven> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/the-innovation-journey> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://purl.org/dc/terms/created> "2026-12-05" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2000/01/rdf-schema#label> "Angel Investing: Wealthy Individuals Funding Start-ups with Their Own Money" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel financing" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel groups" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel investing" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel investment" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel investor" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "angel investors" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "business angels" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#altLabel> "informal venture capital" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/entrepreneurial-finance> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/entrepreneurship> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#definition> "Equity investment by high-net-worth individuals, often former entrepreneurs, who put their own money into very young companies, increasingly through organized angel groups that pool screening and due diligence; in the US it is the main outside equity source at the seed and start-up stage." .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Angel Investing: Wealthy Individuals Funding Start-ups with Their Own Money" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/effectuation> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/lean-startup> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/product-market-fit> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/venture-capital> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <https://github.com/john1hsu/business-knowledge-graph/ontology#alternativeTo> <https://github.com/john1hsu/business-knowledge-graph/id/venture-capital> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "innovation-and-entrepreneurship" .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/adverse-selection> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/information-asymmetry> .
+<https://github.com/john1hsu/business-knowledge-graph/id/angel-investing> <https://github.com/john1hsu/business-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/business-knowledge-graph/id/accredited-investor> .
 <https://github.com/john1hsu/business-knowledge-graph/id/antitrust-law> <http://purl.org/dc/terms/created> "2026-10-31" .
 <https://github.com/john1hsu/business-knowledge-graph/id/antitrust-law> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Regulation> .
 <https://github.com/john1hsu/business-knowledge-graph/id/antitrust-law> <http://www.w3.org/2000/01/rdf-schema#label> "Antitrust Law" .
@@ -6988,6 +7018,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/andrew-van-de-ven/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/andrew-van-de-ven/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "organization" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/andrew-van-de-ven/s6> <https://schema.org/url> "https://www.schweitzer-online.de/en/buch/de-Ven/Innovation-Journey/9780195133073/A1031940/" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> <http://purl.org/dc/terms/publisher> "William R. Kerr, Josh Lerner and Antoinette Schoar, MIT, 2011 (published in Review of Financial Studies 27(1), 2014)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> <http://purl.org/dc/terms/title> "The Consequences of Entrepreneurial Finance: Evidence from Angel Financings (working paper version)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s1> <https://schema.org/url> "https://web.mit.edu/aschoar/www/KLS-Angels-June2011.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research, 2010" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> <http://purl.org/dc/terms/title> "The Consequences of Entrepreneurial Finance: A Regression Discontinuity Analysis (NBER Working Paper 15831)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s2> <https://schema.org/url> "https://www.nber.org/papers/W15831" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> <http://purl.org/dc/terms/title> "Consequences of Entrepreneurial Finance (NBER Digest, July 2010)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s3> <https://schema.org/url> "https://www.nber.org/digest/jul10/consequences-entrepreneurial-finance" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> <http://purl.org/dc/terms/publisher> "Jeffrey Sohl, Center for Venture Research, University of New Hampshire" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> <http://purl.org/dc/terms/title> "The Angel Market in 2024: A Stable Market Before the AI Frenzy" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s4> <https://schema.org/url> "https://paulcollege.unh.edu/sites/default/files/media/2025-12/FY%202024%20Analysis%20Report%20Final.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> <http://purl.org/dc/terms/publisher> "Robert Wiltbank and Warren Boeker, Ewing Marion Kauffman Foundation and Angel Capital Education Foundation, 2007" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> <http://purl.org/dc/terms/title> "Returns to Angel Investors in Groups" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s5> <https://schema.org/url> "https://www.angelcapitalassociation.org/data/Documents/Resources/AngelGroupResarch/1d%20-%20Resources%20-%20Research/6%20RSCH_-_ACEF_-_Returns_to_Angel_Investor_in_Groups.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> <http://purl.org/dc/terms/publisher> "U.S. Securities and Exchange Commission" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> <http://purl.org/dc/terms/title> "Accredited Investors" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/angel-investing/s6> <https://schema.org/url> "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/antitrust-law/s1> <http://purl.org/dc/terms/publisher> "Federal Trade Commission" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/antitrust-law/s1> <http://purl.org/dc/terms/title> "The Antitrust Laws" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/antitrust-law/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .

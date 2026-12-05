@@ -292,6 +292,32 @@
     ]
   },
   {
+    "id": "kt:angel-investing",
+    "title": "Angel Investing: Wealthy Individuals Funding Start-ups with Their Own Money",
+    "aliases": [
+      "angel investing",
+      "angel investment",
+      "angel investor",
+      "angel investors",
+      "business angels",
+      "angel financing",
+      "angel groups",
+      "informal venture capital"
+    ],
+    "type": "Practice",
+    "domain": "innovation-and-entrepreneurship",
+    "file": "articles/innovation-and-entrepreneurship/angel-investing.md",
+    "created": "2026-12-05",
+    "source_urls": [
+      "https://web.mit.edu/aschoar/www/KLS-Angels-June2011.pdf",
+      "https://www.nber.org/papers/W15831",
+      "https://www.nber.org/digest/jul10/consequences-entrepreneurial-finance",
+      "https://paulcollege.unh.edu/sites/default/files/media/2025-12/FY%202024%20Analysis%20Report%20Final.pdf",
+      "https://www.angelcapitalassociation.org/data/Documents/Resources/AngelGroupResarch/1d%20-%20Resources%20-%20Research/6%20RSCH_-_ACEF_-_Returns_to_Angel_Investor_in_Groups.pdf",
+      "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors"
+    ]
+  },
+  {
     "id": "kt:antitrust-law",
     "title": "Antitrust Law",
     "aliases": [

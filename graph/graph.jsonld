@@ -14222,6 +14222,103 @@
       ]
     },
     {
+      "@id": "kt:angel-investing",
+      "@type": "kto:Practice",
+      "skos:prefLabel": "Angel Investing: Wealthy Individuals Funding Start-ups with Their Own Money",
+      "skos:definition": "Equity investment by high-net-worth individuals, often former entrepreneurs, who put their own money into very young companies, increasingly through organized angel groups that pool screening and due diligence; in the US it is the main outside equity source at the seed and start-up stage.",
+      "kto:domain": "innovation-and-entrepreneurship",
+      "dcterms:created": "2026-12-05",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "The Consequences of Entrepreneurial Finance: Evidence from Angel Financings (working paper version)",
+          "dcterms:publisher": "William R. Kerr, Josh Lerner and Antoinette Schoar, MIT, 2011 (published in Review of Financial Studies 27(1), 2014)",
+          "schema:url": "https://web.mit.edu/aschoar/www/KLS-Angels-June2011.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The Consequences of Entrepreneurial Finance: A Regression Discontinuity Analysis (NBER Working Paper 15831)",
+          "dcterms:publisher": "National Bureau of Economic Research, 2010",
+          "schema:url": "https://www.nber.org/papers/W15831",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Consequences of Entrepreneurial Finance (NBER Digest, July 2010)",
+          "dcterms:publisher": "National Bureau of Economic Research",
+          "schema:url": "https://www.nber.org/digest/jul10/consequences-entrepreneurial-finance",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The Angel Market in 2024: A Stable Market Before the AI Frenzy",
+          "dcterms:publisher": "Jeffrey Sohl, Center for Venture Research, University of New Hampshire",
+          "schema:url": "https://paulcollege.unh.edu/sites/default/files/media/2025-12/FY%202024%20Analysis%20Report%20Final.pdf",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Returns to Angel Investors in Groups",
+          "dcterms:publisher": "Robert Wiltbank and Warren Boeker, Ewing Marion Kauffman Foundation and Angel Capital Education Foundation, 2007",
+          "schema:url": "https://www.angelcapitalassociation.org/data/Documents/Resources/AngelGroupResarch/1d%20-%20Resources%20-%20Research/6%20RSCH_-_ACEF_-_Returns_to_Angel_Investor_in_Groups.pdf",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Accredited Investors",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission",
+          "schema:url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/accredited-investors",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/innovation-and-entrepreneurship/angel-investing.md",
+      "skos:altLabel": [
+        "angel investing",
+        "angel investment",
+        "angel investor",
+        "angel investors",
+        "business angels",
+        "angel financing",
+        "angel groups",
+        "informal venture capital"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:entrepreneurial-finance"
+        },
+        {
+          "@id": "kt:entrepreneurship"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:venture-capital"
+        },
+        {
+          "@id": "kt:lean-startup"
+        },
+        {
+          "@id": "kt:product-market-fit"
+        },
+        {
+          "@id": "kt:effectuation"
+        }
+      ],
+      "kto:alternativeTo": [
+        {
+          "@id": "kt:venture-capital"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:information-asymmetry"
+        },
+        {
+          "@id": "kt:adverse-selection"
+        }
+      ],
+      "kto:regulatedBy": [
+        {
+          "@id": "kt:accredited-investor"
+        }
+      ]
+    },
+    {
       "@id": "kt:clayton-christensen",
       "@type": "kto:Person",
       "skos:prefLabel": "Clayton Christensen",

@@ -62,6 +62,8 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:edgar-schein` | `kt:organizational-culture`, `kt:psychological-safety` |
 | `kt:elton-mayo` | `kt:hawthorne-studies`, `kt:organizational-behavior` |
 | `kt:emergent-strategy` | `kt:strategic-management`, `kt:strategic-planning` |
+| `kt:entrepreneurial-finance` | `kt:angel-investing`, `kt:venture-capital` |
+| `kt:entrepreneurship` | `kt:angel-investing`, `kt:effectuation` |
 | `kt:equity-theory` | `kt:employee-motivation`, `kt:expectancy-theory` |
 | `kt:evidence-based-management` | `kt:decision-making`, `kt:organizational-behavior` |
 | `kt:failure-mode-and-effects-analysis` | `kt:fault-tree-analysis`, `kt:root-cause-analysis` |
@@ -168,6 +170,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:accounting-equation` | `kt:double-entry-bookkeeping` |
 | `kt:accounting-principles-board` | `kt:financial-accounting-standards-board` |
 | `kt:accounting-rate-of-return` | `kt:payback-period` |
+| `kt:accredited-investor` | `kt:angel-investing` |
 | `kt:accrual-anomaly` | `kt:statement-of-cash-flows` |
 | `kt:accrued-revenue` | `kt:deferred-revenue` |
 | `kt:adolf-berle` | `kt:separation-of-ownership-and-control` |
@@ -185,7 +188,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:an-experimental-application-of-the-delphi-method-to-the-use-of-experts-1963` | `kt:delphi-method` |
 | `kt:analog-devices` | `kt:balanced-scorecard` |
 | `kt:andy-rachleff` | `kt:product-market-fit` |
-| `kt:angel-investing` | `kt:venture-capital` |
 | `kt:annual-model-change` | `kt:ford-model-t` |
 | `kt:anti-fraud-enforcement` | `kt:false-claims-act` |
 | `kt:aol-time-warner-merger` | `kt:mergers-and-acquisitions` |
@@ -329,8 +331,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:enterprise-value-multiples` | `kt:ebitda` |
 | `kt:entire-fairness-standard` | `kt:business-judgment-rule` |
 | `kt:entrenchment-index` | `kt:corporate-governance` |
-| `kt:entrepreneurial-finance` | `kt:venture-capital` |
-| `kt:entrepreneurship` | `kt:effectuation` |
 | `kt:eric-maskin` | `kt:jean-tirole` |
 | `kt:eric-ries` | `kt:lean-startup` |
 | `kt:escalation-of-commitment` | `kt:decision-making` |
