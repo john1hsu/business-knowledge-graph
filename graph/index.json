@@ -3172,6 +3172,26 @@
     ]
   },
   {
+    "id": "kt:internal-control-over-financial-reporting",
+    "title": "Internal Control over Financial Reporting (ICFR): Controls That Make Reported Numbers Reliable",
+    "aliases": [
+      "ICFR",
+      "internal controls over financial reporting",
+      "ICOFR"
+    ],
+    "type": "Concept",
+    "domain": "accounting-and-reporting",
+    "file": "articles/accounting-and-reporting/internal-control-over-financial-reporting.md",
+    "created": "2026-12-06",
+    "source_urls": [
+      "https://www.govinfo.gov/content/pkg/FR-2003-06-18/html/03-14640.htm",
+      "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201",
+      "https://www.journalofaccountancy.com/news/2013/may/20137970.html",
+      "https://faculty.washington.edu/smcvay/GM_2005.pdf",
+      "https://corpgov.law.harvard.edu/2009/02/23/sox-deficiencies-and-firm-risk"
+    ]
+  },
+  {
     "id": "kt:internal-rate-of-return",
     "title": "Internal Rate of Return: The Discount Rate That Sets NPV to Zero",
     "aliases": [

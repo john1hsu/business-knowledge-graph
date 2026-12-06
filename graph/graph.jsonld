@@ -1328,6 +1328,97 @@
       ]
     },
     {
+      "@id": "kt:internal-control-over-financial-reporting",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Internal Control over Financial Reporting (ICFR): Controls That Make Reported Numbers Reliable",
+      "skos:definition": "The process, designed under a public company's CEO and CFO and carried out by its board, management and staff, that gives reasonable assurance that financial statements are reliable and prepared under GAAP; SEC rules adopted under SOX Section 404 require management to assess it every year and, for larger issuers, an auditor to attest to it.",
+      "kto:domain": "accounting-and-reporting",
+      "dcterms:created": "2026-12-06",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Management's Report on Internal Control Over Financial Reporting and Certification of Disclosure in Exchange Act Periodic Reports; Final Rule (Release Nos. 33-8238; 34-47986), Federal Register 68(117), June 18, 2003",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission (via govinfo)",
+          "schema:url": "https://www.govinfo.gov/content/pkg/FR-2003-06-18/html/03-14640.htm",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "AS 2201: An Audit of Internal Control Over Financial Reporting That Is Integrated with An Audit of Financial Statements",
+          "dcterms:publisher": "Public Company Accounting Oversight Board",
+          "schema:url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201",
+          "kto:sourceType": "standards-body"
+        },
+        {
+          "dcterms:title": "Newly released COSO framework a fresh look at internal control",
+          "dcterms:publisher": "Journal of Accountancy (AICPA)",
+          "schema:url": "https://www.journalofaccountancy.com/news/2013/may/20137970.html",
+          "kto:sourceType": "practitioner-journal"
+        },
+        {
+          "dcterms:title": "The Disclosure of Material Weaknesses in Internal Control after the Sarbanes-Oxley Act (Ge and McVay, Accounting Horizons 19(3), 2005)",
+          "dcterms:publisher": "University of Washington (author copy)",
+          "schema:url": "https://faculty.washington.edu/smcvay/GM_2005.pdf",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "SOX Deficiencies and Firm Risk",
+          "dcterms:publisher": "Harvard Law School Forum on Corporate Governance",
+          "schema:url": "https://corpgov.law.harvard.edu/2009/02/23/sox-deficiencies-and-firm-risk",
+          "kto:sourceType": "academic"
+        }
+      ],
+      "kto:file": "articles/accounting-and-reporting/internal-control-over-financial-reporting.md",
+      "skos:altLabel": [
+        "ICFR",
+        "internal controls over financial reporting",
+        "ICOFR"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:financial-accounting"
+        },
+        {
+          "@id": "kt:corporate-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:audit-committee"
+        },
+        {
+          "@id": "kt:whistleblowing"
+        },
+        {
+          "@id": "kt:double-entry-bookkeeping"
+        },
+        {
+          "@id": "kt:enron-scandal"
+        }
+      ],
+      "kto:regulatedBy": [
+        {
+          "@id": "kt:sarbanes-oxley-act"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:gaap"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:coso-internal-control-integrated-framework"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:information-asymmetry"
+        },
+        {
+          "@id": "kt:principal-agent-problem"
+        }
+      ]
+    },
+    {
       "@id": "kt:inventory-costing-methods",
       "@type": "kto:Practice",
       "skos:prefLabel": "Inventory Costing Methods: FIFO, LIFO, Weighted Average and Specific Identification",
