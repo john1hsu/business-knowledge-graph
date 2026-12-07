@@ -13,6 +13,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:creating-shared-value` | `kt:corporate-social-responsibility`, `kt:base-of-the-pyramid`, `kt:michael-porter` |
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
 | `kt:dodd-frank-act` | `kt:sarbanes-oxley-act`, `kt:executive-compensation`, `kt:whistleblowing` |
+| `kt:hostile-takeover` | `kt:dual-class-shares`, `kt:shareholder-activism`, `kt:mergers-and-acquisitions` |
 | `kt:kaoru-ishikawa` | `kt:ishikawa-diagram`, `kt:joseph-juran`, `kt:total-quality-management` |
 | `kt:kiichiro-toyoda` | `kt:toyota-motor-corporation`, `kt:just-in-time`, `kt:taiichi-ohno` |
 | `kt:master-production-schedule` | `kt:bill-of-materials`, `kt:material-requirements-planning`, `kt:production-planning-and-control` |
@@ -86,7 +87,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:heuristics-and-biases` | `kt:decision-making`, `kt:overconfidence-bias` |
 | `kt:highest-technically-rated-fair-and-reasonable-price` | `kt:best-value-tradeoff`, `kt:lowest-price-technically-acceptable` |
 | `kt:holding-company` | `kt:google`, `kt:standard-oil` |
-| `kt:hostile-takeover` | `kt:dual-class-shares`, `kt:mergers-and-acquisitions` |
 | `kt:human-relations-movement` | `kt:hawthorne-studies`, `kt:management-theory` |
 | `kt:income-statement` | `kt:ebitda`, `kt:statement-of-cash-flows` |
 | `kt:index-fund` | `kt:capital-asset-pricing-model`, `kt:efficient-market-hypothesis` |
@@ -108,6 +108,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:manufacturing-resource-planning` | `kt:enterprise-resource-planning`, `kt:material-requirements-planning` |
 | `kt:marchand-v-barnhill` | `kt:caremark-oversight-duty`, `kt:fiduciary-duty` |
 | `kt:market-failure` | `kt:adverse-selection`, `kt:information-asymmetry` |
+| `kt:market-for-corporate-control` | `kt:separation-of-ownership-and-control`, `kt:shareholder-activism` |
 | `kt:market-power` | `kt:oligopoly`, `kt:price-discrimination` |
 | `kt:market-structure` | `kt:oligopoly`, `kt:barriers-to-entry` |
 | `kt:mass-customization` | `kt:bill-of-materials`, `kt:mass-production` |
@@ -142,10 +143,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:sams-club` | `kt:walmart`, `kt:membership-warehouse-club` |
 | `kt:say-on-pay` | `kt:executive-compensation`, `kt:proxy-advisory-firm` |
 | `kt:screening-theory` | `kt:adverse-selection`, `kt:information-asymmetry` |
+| `kt:securities-exchange-act-of-1934` | `kt:proxy-advisory-firm`, `kt:shareholder-activism` |
 | `kt:self-efficacy` | `kt:expectancy-theory`, `kt:goal-setting-theory` |
 | `kt:semiconductor-industry` | `kt:intel`, `kt:intel` |
 | `kt:servperf` | `kt:service-quality`, `kt:servqual` |
-| `kt:shareholder-activism` | `kt:blockbuster-decline`, `kt:procter-and-gamble` |
 | `kt:sherman-act` | `kt:standard-oil`, `kt:antitrust-law` |
 | `kt:sociology` | `kt:max-weber`, `kt:organization-theory` |
 | `kt:stewart-myers` | `kt:pecking-order-theory`, `kt:real-options` |
@@ -489,7 +490,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:managerial-grid` | `kt:situational-leadership` |
 | `kt:manifesto-for-agile-software-development` | `kt:agile-software-development` |
 | `kt:mark-h-moore` | `kt:public-value` |
-| `kt:market-for-corporate-control` | `kt:separation-of-ownership-and-control` |
 | `kt:market-orientation` | `kt:marketing` |
 | `kt:market-provision-of-broadcasting-2005` | `kt:advertising-supported-business-model` |
 | `kt:market-segmentation-1956` | `kt:segmentation-targeting-positioning` |
@@ -655,7 +655,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:scqa-framework` | `kt:pyramid-principle` |
 | `kt:scrum` | `kt:agile-software-development` |
 | `kt:sean-ellis-test` | `kt:product-market-fit` |
-| `kt:securities-exchange-act-of-1934` | `kt:proxy-advisory-firm` |
 | `kt:securities-regulation` | `kt:sarbanes-oxley-act` |
 | `kt:self-determination-theory` | `kt:employee-motivation` |
 | `kt:sergey-brin` | `kt:google` |

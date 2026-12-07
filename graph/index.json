@@ -5406,6 +5406,27 @@
     ]
   },
   {
+    "id": "kt:shareholder-activism",
+    "title": "Shareholder Activism",
+    "aliases": [
+      "activist investing",
+      "hedge fund activism",
+      "investor activism",
+      "activist shareholders"
+    ],
+    "type": "Practice",
+    "domain": "business-ethics-and-governance",
+    "file": "articles/business-ethics-and-governance/shareholder-activism.md",
+    "created": "2026-12-07",
+    "source_urls": [
+      "https://ideas.repec.org/a/bla/jfinan/v63y2008i4p1729-1775.html",
+      "https://www.nber.org/papers/w21227",
+      "https://ideas.repec.org/a/now/jnlacg/109.00000003.html",
+      "https://www.sec.gov/news/press-release/2023-219",
+      "https://www.sec.gov/news/press-release/2021-235"
+    ]
+  },
+  {
     "id": "kt:shareholder-primacy",
     "title": "Shareholder Primacy: The Corporate Objective of Maximizing Shareholder Value",
     "aliases": [

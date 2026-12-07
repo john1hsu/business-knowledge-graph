@@ -3793,6 +3793,98 @@
       ]
     },
     {
+      "@id": "kt:shareholder-activism",
+      "@type": "kto:Practice",
+      "skos:prefLabel": "Shareholder Activism",
+      "skos:definition": "The use of an equity stake by an investor, most visibly an activist hedge fund, to press a public company's board and management for changes in strategy, capital allocation, governance or leadership, through private engagement, public campaigns, shareholder votes or proxy contests.",
+      "kto:domain": "business-ethics-and-governance",
+      "dcterms:created": "2026-12-07",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Hedge Fund Activism, Corporate Governance, and Firm Performance",
+          "dcterms:publisher": "Journal of Finance, 63(4), 2008 (RePEc/IDEAS listing)",
+          "schema:url": "https://ideas.repec.org/a/bla/jfinan/v63y2008i4p1729-1775.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "The Long-Term Effects of Hedge Fund Activism",
+          "dcterms:publisher": "National Bureau of Economic Research, Working Paper 21227, 2015",
+          "schema:url": "https://www.nber.org/papers/w21227",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "The Wolf at the Door: The Impact of Hedge Fund Activism on Corporate Governance",
+          "dcterms:publisher": "Annals of Corporate Governance, 1(1), 2016 (RePEc/IDEAS listing)",
+          "schema:url": "https://ideas.repec.org/a/now/jnlacg/109.00000003.html",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "SEC Adopts Amendments to Rules Governing Beneficial Ownership Reporting",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission (Press Release 2023-219)",
+          "schema:url": "https://www.sec.gov/news/press-release/2023-219",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "SEC Adopts New Rules for Universal Proxy Cards in Contested Director Elections",
+          "dcterms:publisher": "U.S. Securities and Exchange Commission (Press Release 2021-235)",
+          "schema:url": "https://www.sec.gov/news/press-release/2021-235",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/business-ethics-and-governance/shareholder-activism.md",
+      "skos:altLabel": [
+        "activist investing",
+        "hedge fund activism",
+        "investor activism",
+        "activist shareholders"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:corporate-governance"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:agency-costs"
+        },
+        {
+          "@id": "kt:shareholder-primacy"
+        },
+        {
+          "@id": "kt:board-of-directors"
+        },
+        {
+          "@id": "kt:proxy-advisory-firm"
+        },
+        {
+          "@id": "kt:dual-class-shares"
+        },
+        {
+          "@id": "kt:market-for-corporate-control"
+        }
+      ],
+      "kto:mitigates": [
+        {
+          "@id": "kt:principal-agent-problem"
+        }
+      ],
+      "kto:regulatedBy": [
+        {
+          "@id": "kt:securities-exchange-act-of-1934"
+        }
+      ],
+      "kto:exemplifiedBy": [
+        {
+          "@id": "kt:blockbuster-decline"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:hostile-takeover"
+        }
+      ]
+    },
+    {
       "@id": "kt:shareholder-primacy",
       "@type": "kto:Theory",
       "skos:prefLabel": "Shareholder Primacy: The Corporate Objective of Maximizing Shareholder Value",

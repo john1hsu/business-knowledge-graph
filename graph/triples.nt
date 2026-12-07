@@ -6465,6 +6465,32 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/share-repurchase> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/signaling-theory> .
 <https://github.com/john1hsu/business-knowledge-graph/id/share-repurchase> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/agency-costs> .
 <https://github.com/john1hsu/business-knowledge-graph/id/share-repurchase> <https://github.com/john1hsu/business-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/business-knowledge-graph/id/rule-10b-18> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://purl.org/dc/terms/created> "2026-12-07" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2000/01/rdf-schema#label> "Shareholder Activism" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#altLabel> "activist investing" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#altLabel> "activist shareholders" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#altLabel> "hedge fund activism" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#altLabel> "investor activism" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/corporate-governance> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#definition> "The use of an equity stake by an investor, most visibly an activist hedge fund, to press a public company's board and management for changes in strategy, capital allocation, governance or leadership, through private engagement, public campaigns, shareholder votes or proxy contests." .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#prefLabel> "Shareholder Activism" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/agency-costs> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/board-of-directors> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/dual-class-shares> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/market-for-corporate-control> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/proxy-advisory-firm> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/shareholder-primacy> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <https://github.com/john1hsu/business-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/business-knowledge-graph/id/hostile-takeover> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "business-ethics-and-governance" .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <https://github.com/john1hsu/business-knowledge-graph/ontology#exemplifiedBy> <https://github.com/john1hsu/business-knowledge-graph/id/blockbuster-decline> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <https://github.com/john1hsu/business-knowledge-graph/ontology#mitigates> <https://github.com/john1hsu/business-knowledge-graph/id/principal-agent-problem> .
+<https://github.com/john1hsu/business-knowledge-graph/id/shareholder-activism> <https://github.com/john1hsu/business-knowledge-graph/ontology#regulatedBy> <https://github.com/john1hsu/business-knowledge-graph/id/securities-exchange-act-of-1934> .
 <https://github.com/john1hsu/business-knowledge-graph/id/shareholder-primacy> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/business-knowledge-graph/id/shareholder-primacy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Theory> .
 <https://github.com/john1hsu/business-knowledge-graph/id/shareholder-primacy> <http://www.w3.org/2000/01/rdf-schema#label> "Shareholder Primacy: The Corporate Objective of Maximizing Shareholder Value" .
@@ -13848,6 +13874,31 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/share-repurchase/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/share-repurchase/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/share-repurchase/s6> <https://schema.org/url> "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> <http://purl.org/dc/terms/publisher> "Journal of Finance, 63(4), 2008 (RePEc/IDEAS listing)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> <http://purl.org/dc/terms/title> "Hedge Fund Activism, Corporate Governance, and Firm Performance" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s1> <https://schema.org/url> "https://ideas.repec.org/a/bla/jfinan/v63y2008i4p1729-1775.html" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> <http://purl.org/dc/terms/publisher> "National Bureau of Economic Research, Working Paper 21227, 2015" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> <http://purl.org/dc/terms/title> "The Long-Term Effects of Hedge Fund Activism" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s2> <https://schema.org/url> "https://www.nber.org/papers/w21227" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> <http://purl.org/dc/terms/publisher> "Annals of Corporate Governance, 1(1), 2016 (RePEc/IDEAS listing)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> <http://purl.org/dc/terms/title> "The Wolf at the Door: The Impact of Hedge Fund Activism on Corporate Governance" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s3> <https://schema.org/url> "https://ideas.repec.org/a/now/jnlacg/109.00000003.html" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> <http://purl.org/dc/terms/publisher> "U.S. Securities and Exchange Commission (Press Release 2023-219)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> <http://purl.org/dc/terms/title> "SEC Adopts Amendments to Rules Governing Beneficial Ownership Reporting" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s4> <https://schema.org/url> "https://www.sec.gov/news/press-release/2023-219" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> <http://purl.org/dc/terms/publisher> "U.S. Securities and Exchange Commission (Press Release 2021-235)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> <http://purl.org/dc/terms/title> "SEC Adopts New Rules for Universal Proxy Cards in Contested Director Elections" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-activism/s5> <https://schema.org/url> "https://www.sec.gov/news/press-release/2021-235" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-primacy/s1> <http://purl.org/dc/terms/publisher> "The New York Times Magazine, September 13, 1970 (copy hosted by University of Pittsburgh)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-primacy/s1> <http://purl.org/dc/terms/title> "A Friedman Doctrine: The Social Responsibility of Business Is to Increase Its Profits" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/shareholder-primacy/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
