@@ -20892,6 +20892,96 @@
       ]
     },
     {
+      "@id": "kt:marketing-strategy",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Marketing Strategy: An Organization's Integrated Choices About Products, Markets and Marketing Resources",
+      "skos:definition": "An organization's integrated pattern of decisions about which products to offer, which markets and customers to serve, what marketing actions to take and how to allocate marketing resources so as to create, communicate and deliver value and achieve its objectives; it sits between corporate and business strategy above and the marketing plan and mix below.",
+      "kto:domain": "marketing",
+      "dcterms:created": "2026-12-08",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Strategic Marketing and Marketing Strategy: Domain, Definition, Fundamental Issues and Foundational Premises (MSI Special Report 09-214)",
+          "dcterms:publisher": "Marketing Science Institute (Rajan Varadarajan, Texas A&M University)",
+          "schema:url": "https://www.msi.org/wp-content/uploads/2020/06/MSI_SR_09_214.pdf",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "2.1 Developing a Strategic Plan (Principles of Marketing)",
+          "dcterms:publisher": "OpenStax, Rice University",
+          "schema:url": "https://openstax.org/books/principles-marketing/pages/2-1-developing-a-strategic-plan",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "11.2 Creating a Marketing Strategy (Introduction to Business)",
+          "dcterms:publisher": "OpenStax, Rice University",
+          "schema:url": "https://openstax.org/books/introduction-business/pages/11-2-creating-a-marketing-strategy",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "2.3 Purpose and Structure of the Marketing Plan (Principles of Marketing)",
+          "dcterms:publisher": "OpenStax, Rice University",
+          "schema:url": "https://openstax.org/books/principles-marketing/pages/2-3-purpose-and-structure-of-the-marketing-plan",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Understanding the Marketing Department's Influence Within the Firm (Journal of Marketing, 73, 2009)",
+          "dcterms:publisher": "Peter C. Verhoef and Peter S.H. Leeflang, University of Groningen",
+          "schema:url": "https://www.rug.nl/staff/p.c.verhoef/jm_marketing_influence.pdf",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/marketing/marketing-strategy.md",
+      "skos:altLabel": [
+        "marketing strategy",
+        "marketing strategies"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:marketing"
+        },
+        {
+          "@id": "kt:strategic-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:segmentation-targeting-positioning"
+        },
+        {
+          "@id": "kt:marketing-mix"
+        },
+        {
+          "@id": "kt:competitive-advantage"
+        },
+        {
+          "@id": "kt:relationship-marketing"
+        },
+        {
+          "@id": "kt:customer-relationship-management"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:strategic-planning"
+        }
+      ],
+      "kto:hasPart": [
+        {
+          "@id": "kt:marketing-plan"
+        }
+      ],
+      "kto:measuredBy": [
+        {
+          "@id": "kt:marketing-metrics"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:market-orientation"
+        }
+      ]
+    },
+    {
       "@id": "kt:marketing",
       "@type": "kto:Field",
       "skos:prefLabel": "Marketing: The Discipline of Creating, Communicating and Delivering Value to Customers",

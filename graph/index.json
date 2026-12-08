@@ -3843,6 +3843,25 @@
     ]
   },
   {
+    "id": "kt:marketing-strategy",
+    "title": "Marketing Strategy: An Organization's Integrated Choices About Products, Markets and Marketing Resources",
+    "aliases": [
+      "marketing strategy",
+      "marketing strategies"
+    ],
+    "type": "Concept",
+    "domain": "marketing",
+    "file": "articles/marketing/marketing-strategy.md",
+    "created": "2026-12-08",
+    "source_urls": [
+      "https://www.msi.org/wp-content/uploads/2020/06/MSI_SR_09_214.pdf",
+      "https://openstax.org/books/principles-marketing/pages/2-1-developing-a-strategic-plan",
+      "https://openstax.org/books/introduction-business/pages/11-2-creating-a-marketing-strategy",
+      "https://openstax.org/books/principles-marketing/pages/2-3-purpose-and-structure-of-the-marketing-plan",
+      "https://www.rug.nl/staff/p.c.verhoef/jm_marketing_influence.pdf"
+    ]
+  },
+  {
     "id": "kt:mass-production",
     "title": "Mass Production: Interchangeable Parts, the Moving Assembly Line and High-Volume Standardization",
     "aliases": [

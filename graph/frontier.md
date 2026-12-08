@@ -4,7 +4,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:marketing-strategy` | `kt:customer-relationship-management`, `kt:marketing-mix`, `kt:marketing`, `kt:relationship-marketing`, `kt:segmentation-targeting-positioning` |
 | `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory`, `kt:organizational-structure` |
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
@@ -109,6 +108,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:marchand-v-barnhill` | `kt:caremark-oversight-duty`, `kt:fiduciary-duty` |
 | `kt:market-failure` | `kt:adverse-selection`, `kt:information-asymmetry` |
 | `kt:market-for-corporate-control` | `kt:separation-of-ownership-and-control`, `kt:shareholder-activism` |
+| `kt:market-orientation` | `kt:marketing-strategy`, `kt:marketing` |
 | `kt:market-power` | `kt:oligopoly`, `kt:price-discrimination` |
 | `kt:market-structure` | `kt:oligopoly`, `kt:barriers-to-entry` |
 | `kt:mass-customization` | `kt:bill-of-materials`, `kt:mass-production` |
@@ -490,10 +490,10 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:managerial-grid` | `kt:situational-leadership` |
 | `kt:manifesto-for-agile-software-development` | `kt:agile-software-development` |
 | `kt:mark-h-moore` | `kt:public-value` |
-| `kt:market-orientation` | `kt:marketing` |
 | `kt:market-provision-of-broadcasting-2005` | `kt:advertising-supported-business-model` |
 | `kt:market-segmentation-1956` | `kt:segmentation-targeting-positioning` |
 | `kt:market-timing-theory-of-capital-structure` | `kt:capital-structure` |
+| `kt:marketing-plan` | `kt:marketing-strategy` |
 | `kt:marketplace-for-the-acquisition-of-professional-services` | `kt:revolutionary-far-overhaul` |
 | `kt:mary-parker-follett` | `kt:lyndall-urwick` |
 | `kt:maslows-hierarchy-of-needs` | `kt:employee-motivation` |
