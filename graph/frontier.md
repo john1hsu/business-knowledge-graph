@@ -8,6 +8,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
+| `kt:alfred-d-chandler-jr` | `kt:general-motors`, `kt:pennsylvania-railroad`, `kt:strategic-management` |
 | `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique`, `kt:triz` |
 | `kt:creating-shared-value` | `kt:corporate-social-responsibility`, `kt:base-of-the-pyramid`, `kt:michael-porter` |
 | `kt:delaware-general-corporation-law` | `kt:board-of-directors`, `kt:business-judgment-rule`, `kt:corporate-law` |
@@ -28,7 +29,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:acceptance-sampling` | `kt:statistical-process-control`, `kt:statistical-process-control` |
 | `kt:accounting` | `kt:financial-accounting`, `kt:managerial-accounting` |
 | `kt:airline-deregulation-act` | `kt:southwest-airlines`, `kt:airline-industry` |
-| `kt:alfred-d-chandler-jr` | `kt:general-motors`, `kt:strategic-management` |
 | `kt:american-customer-satisfaction-index` | `kt:customer-satisfaction`, `kt:net-promoter-score` |
 | `kt:andre-delbecq` | `kt:nominal-group-technique`, `kt:andrew-van-de-ven` |
 | `kt:andy-grove` | `kt:intel`, `kt:okrs` |
@@ -132,6 +132,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:problem-formulation` | `kt:structured-problem-solving`, `kt:wicked-problems` |
 | `kt:prospect-theory` | `kt:behavioral-finance`, `kt:decision-making` |
 | `kt:public-company-accounting-oversight-board` | `kt:sarbanes-oxley-act`, `kt:audit-committee` |
+| `kt:railroad-industry` | `kt:pennsylvania-railroad`, `kt:pennsylvania-railroad` |
 | `kt:regulation-g` | `kt:ebitda`, `kt:non-gaap-financial-measures` |
 | `kt:resource-dependence-theory` | `kt:disruptive-innovation`, `kt:organization-theory` |
 | `kt:retail-industry` | `kt:walmart`, `kt:walmart` |
@@ -487,6 +488,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:malcolm-baldrige-national-quality-improvement-act` | `kt:malcolm-baldrige-national-quality-award` |
 | `kt:management-and-operating-contract` | `kt:cost-plus-contract` |
 | `kt:management-by-walking-around` | `kt:hewlett-packard` |
+| `kt:managerial-capitalism` | `kt:pennsylvania-railroad` |
 | `kt:managerial-grid` | `kt:situational-leadership` |
 | `kt:manifesto-for-agile-software-development` | `kt:agile-software-development` |
 | `kt:mark-h-moore` | `kt:public-value` |
@@ -559,6 +561,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:paul-hersey` | `kt:situational-leadership` |
 | `kt:pay-for-performance` | `kt:expectancy-theory` |
 | `kt:penetration-pricing` | `kt:pricing-strategy` |
+| `kt:penn-central-bankruptcy` | `kt:pennsylvania-railroad` |
 | `kt:people-analytics` | `kt:google-project-aristotle` |
 | `kt:performance-appraisal` | `kt:performance-management` |
 | `kt:performance-measurement` | `kt:marketing-metrics` |
@@ -721,6 +724,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:the-principles-of-scientific-management` | `kt:scientific-management` |
 | `kt:the-product-portfolio-1970` | `kt:bcg-growth-share-matrix` |
 | `kt:the-pyramid-principle-logic-in-writing-and-thinking` | `kt:pyramid-principle` |
+| `kt:the-railroads-pioneers-in-modern-corporate-management-1965` | `kt:pennsylvania-railroad` |
 | `kt:the-rational-manager-1965` | `kt:kepner-tregoe-method` |
 | `kt:the-servant-as-leader-1970` | `kt:servant-leadership` |
 | `kt:the-study-of-administration-1887` | `kt:public-administration` |

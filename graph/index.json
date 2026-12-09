@@ -4595,6 +4595,28 @@
     ]
   },
   {
+    "id": "kt:pennsylvania-railroad",
+    "title": "Pennsylvania Railroad: Pioneer of Professional Corporate Management",
+    "aliases": [
+      "Pennsylvania Railroad",
+      "Pennsylvania Railroad Company",
+      "PRR",
+      "Pennsy"
+    ],
+    "type": "Company",
+    "domain": "business-history-and-cases",
+    "file": "articles/business-history-and-cases/pennsylvania-railroad.md",
+    "created": "2026-12-09",
+    "source_urls": [
+      "https://www.britannica.com/print/article/450172",
+      "https://www.britannica.com/EBchecked/topic/593105/J-Edgar-Thomson",
+      "https://www.cambridge.org/core/journals/business-history-review/article/railroads-pioneers-in-modern-corporate-management/9C7C0A5BAB79AC2D2FF6C787204A4020",
+      "https://www.library.hbs.edu/hc/railroads/management.html",
+      "https://www.phmc.state.pa.us/portal/communities/railroads/history.html",
+      "https://www.sechistorical.org/museum/galleries/tbi/theory_d.php"
+    ]
+  },
+  {
     "id": "kt:performance-management",
     "title": "Performance Management: Planning, Appraising and Developing Employee Performance",
     "aliases": [

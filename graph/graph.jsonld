@@ -5433,6 +5433,104 @@
       ]
     },
     {
+      "@id": "kt:pennsylvania-railroad",
+      "@type": "kto:Company",
+      "skos:prefLabel": "Pennsylvania Railroad: Pioneer of Professional Corporate Management",
+      "skos:definition": "The Philadelphia-based railroad chartered in 1846 that grew into a roughly 10,000-mile system and one of the largest employers in the United States, studied by business historians as a pioneer of salaried, hierarchical corporate management, until its 1968 merger into Penn Central ended in the June 1970 bankruptcy.",
+      "kto:domain": "business-history-and-cases",
+      "dcterms:created": "2026-12-09",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Pennsylvania Railroad Company",
+          "dcterms:publisher": "Encyclopaedia Britannica",
+          "schema:url": "https://www.britannica.com/print/article/450172",
+          "kto:sourceType": "encyclopedia"
+        },
+        {
+          "dcterms:title": "J. Edgar Thomson",
+          "dcterms:publisher": "Encyclopaedia Britannica",
+          "schema:url": "https://www.britannica.com/EBchecked/topic/593105/J-Edgar-Thomson",
+          "kto:sourceType": "encyclopedia"
+        },
+        {
+          "dcterms:title": "The Railroads: Pioneers in Modern Corporate Management",
+          "dcterms:publisher": "Business History Review 39(1), 1965 (Alfred D. Chandler Jr.)",
+          "schema:url": "https://www.cambridge.org/core/journals/business-history-review/article/railroads-pioneers-in-modern-corporate-management/9C7C0A5BAB79AC2D2FF6C787204A4020",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Laying Down the Principles: Management",
+          "dcterms:publisher": "Baker Library, Harvard Business School",
+          "schema:url": "https://www.library.hbs.edu/hc/railroads/management.html",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Developmental History (Pennsylvania railroads)",
+          "dcterms:publisher": "Pennsylvania Historical and Museum Commission",
+          "schema:url": "https://www.phmc.state.pa.us/portal/communities/railroads/history.html",
+          "kto:sourceType": "government"
+        },
+        {
+          "dcterms:title": "Theory of Disclosure: Penn Central and the 1970s",
+          "dcterms:publisher": "Securities and Exchange Commission Historical Society",
+          "schema:url": "https://www.sechistorical.org/museum/galleries/tbi/theory_d.php",
+          "kto:sourceType": "organization"
+        }
+      ],
+      "kto:file": "articles/business-history-and-cases/pennsylvania-railroad.md",
+      "skos:altLabel": [
+        "Pennsylvania Railroad",
+        "Pennsylvania Railroad Company",
+        "PRR",
+        "Pennsy"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:railroad-industry"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:alfred-d-chandler-jr"
+        },
+        {
+          "@id": "kt:organizational-structure"
+        },
+        {
+          "@id": "kt:managerial-accounting"
+        },
+        {
+          "@id": "kt:general-motors"
+        },
+        {
+          "@id": "kt:standard-oil"
+        },
+        {
+          "@id": "kt:mergers-and-acquisitions"
+        }
+      ],
+      "kto:operatesIn": [
+        {
+          "@id": "kt:railroad-industry"
+        }
+      ],
+      "kto:exemplifies": [
+        {
+          "@id": "kt:managerial-capitalism"
+        }
+      ],
+      "kto:studiedIn": [
+        {
+          "@id": "kt:the-railroads-pioneers-in-modern-corporate-management-1965"
+        }
+      ],
+      "kto:followedBy": [
+        {
+          "@id": "kt:penn-central-bankruptcy"
+        }
+      ]
+    },
+    {
       "@id": "kt:procter-and-gamble",
       "@type": "kto:Company",
       "skos:prefLabel": "Procter & Gamble: From Cincinnati Soap and Candles to Global Brand Portfolio",

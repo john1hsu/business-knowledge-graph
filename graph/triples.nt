@@ -5499,6 +5499,33 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "corporate-finance" .
 <https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/adverse-selection> .
 <https://github.com/john1hsu/business-knowledge-graph/id/pecking-order-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/business-knowledge-graph/id/corporate-financing-and-investment-decisions-1984> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://purl.org/dc/terms/created> "2026-12-09" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Company> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2000/01/rdf-schema#label> "Pennsylvania Railroad: Pioneer of Professional Corporate Management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#altLabel> "PRR" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#altLabel> "Pennsy" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#altLabel> "Pennsylvania Railroad Company" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#altLabel> "Pennsylvania Railroad" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/railroad-industry> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#definition> "The Philadelphia-based railroad chartered in 1846 that grew into a roughly 10,000-mile system and one of the largest employers in the United States, studied by business historians as a pioneer of salaried, hierarchical corporate management, until its 1968 merger into Penn Central ended in the June 1970 bankruptcy." .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pennsylvania Railroad: Pioneer of Professional Corporate Management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/alfred-d-chandler-jr> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/general-motors> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/managerial-accounting> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/mergers-and-acquisitions> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-structure> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/standard-oil> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "business-history-and-cases" .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <https://github.com/john1hsu/business-knowledge-graph/ontology#exemplifies> <https://github.com/john1hsu/business-knowledge-graph/id/managerial-capitalism> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <https://github.com/john1hsu/business-knowledge-graph/ontology#followedBy> <https://github.com/john1hsu/business-knowledge-graph/id/penn-central-bankruptcy> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <https://github.com/john1hsu/business-knowledge-graph/ontology#operatesIn> <https://github.com/john1hsu/business-knowledge-graph/id/railroad-industry> .
+<https://github.com/john1hsu/business-knowledge-graph/id/pennsylvania-railroad> <https://github.com/john1hsu/business-knowledge-graph/ontology#studiedIn> <https://github.com/john1hsu/business-knowledge-graph/id/the-railroads-pioneers-in-modern-corporate-management-1965> .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://purl.org/dc/terms/created> "2026-11-13" .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Practice> .
 <https://github.com/john1hsu/business-knowledge-graph/id/performance-management> <http://www.w3.org/2000/01/rdf-schema#label> "Performance Management: Planning, Appraising and Developing Employee Performance" .
@@ -12798,6 +12825,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/pecking-order-theory/s5> <https://schema.org/url> "https://finance.wharton.upenn.edu/~mrrobert/resources/Publications/PeckingOrderJFE2010.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> <http://purl.org/dc/terms/title> "Pennsylvania Railroad Company" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "encyclopedia" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s1> <https://schema.org/url> "https://www.britannica.com/print/article/450172" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> <http://purl.org/dc/terms/publisher> "Encyclopaedia Britannica" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> <http://purl.org/dc/terms/title> "J. Edgar Thomson" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "encyclopedia" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s2> <https://schema.org/url> "https://www.britannica.com/EBchecked/topic/593105/J-Edgar-Thomson" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> <http://purl.org/dc/terms/publisher> "Business History Review 39(1), 1965 (Alfred D. Chandler Jr.)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> <http://purl.org/dc/terms/title> "The Railroads: Pioneers in Modern Corporate Management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s3> <https://schema.org/url> "https://www.cambridge.org/core/journals/business-history-review/article/railroads-pioneers-in-modern-corporate-management/9C7C0A5BAB79AC2D2FF6C787204A4020" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> <http://purl.org/dc/terms/publisher> "Baker Library, Harvard Business School" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> <http://purl.org/dc/terms/title> "Laying Down the Principles: Management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s4> <https://schema.org/url> "https://www.library.hbs.edu/hc/railroads/management.html" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> <http://purl.org/dc/terms/publisher> "Pennsylvania Historical and Museum Commission" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> <http://purl.org/dc/terms/title> "Developmental History (Pennsylvania railroads)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s5> <https://schema.org/url> "https://www.phmc.state.pa.us/portal/communities/railroads/history.html" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> <http://purl.org/dc/terms/publisher> "Securities and Exchange Commission Historical Society" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> <http://purl.org/dc/terms/title> "Theory of Disclosure: Penn Central and the 1970s" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "organization" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/pennsylvania-railroad/s6> <https://schema.org/url> "https://www.sechistorical.org/museum/galleries/tbi/theory_d.php" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://purl.org/dc/terms/publisher> "U.S. Office of Personnel Management" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://purl.org/dc/terms/title> "Performance Management: Overview & History" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/performance-management/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
