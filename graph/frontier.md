@@ -4,7 +4,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 
 | Node | Referenced by |
 |---|---|
-| `kt:contingency-theory` | `kt:management-theory`, `kt:centralization-and-decentralization`, `kt:organization-theory`, `kt:organizational-structure` |
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
 | `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
@@ -297,6 +296,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:deontology` | `kt:business-ethics` |
 | `kt:dfars-procedures-guidance-and-information` | `kt:defense-federal-acquisition-regulation-supplement` |
 | `kt:dialectical-inquiry` | `kt:devils-advocacy` |
+| `kt:differentiation-and-integration-in-complex-organizations-1967` | `kt:contingency-theory` |
 | `kt:diffusion-of-innovations` | `kt:technology-adoption-life-cycle` |
 | `kt:digital-advertising-industry` | `kt:google` |
 | `kt:dilemmas-in-a-general-theory-of-planning-1973` | `kt:wicked-problems` |
@@ -442,6 +442,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:jean-charles-rochet` | `kt:two-sided-market` |
 | `kt:jensens-alpha` | `kt:michael-c-jensen` |
 | `kt:jidoka` | `kt:toyota-production-system` |
+| `kt:joan-woodward` | `kt:contingency-theory` |
 | `kt:job-characteristics-model` | `kt:j-richard-hackman` |
 | `kt:joe-m-bohlen` | `kt:technology-adoption-life-cycle` |
 | `kt:joe-s-bain` | `kt:industrial-organization` |
@@ -504,6 +505,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:matrix-organization` | `kt:organizational-structure` |
 | `kt:mcdonalds` | `kt:business-format-franchising` |
 | `kt:measure-costs-right-make-the-right-decisions-1988` | `kt:activity-based-costing` |
+| `kt:mechanistic-and-organic-organizations` | `kt:contingency-theory` |
 | `kt:media-industry` | `kt:advertising-supported-business-model` |
 | `kt:medicare` | `kt:false-claims-act` |
 | `kt:melvin-webber` | `kt:wicked-problems` |
@@ -690,6 +692,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:steve-jobs` | `kt:apple-inc` |
 | `kt:steve-wozniak` | `kt:apple-inc` |
 | `kt:strategic-business-unit` | `kt:bcg-growth-share-matrix` |
+| `kt:strategic-choice-theory` | `kt:contingency-theory` |
 | `kt:strategic-decision-making` | `kt:devils-advocacy` |
 | `kt:strategic-management-a-stakeholder-approach` | `kt:stakeholder-theory` |
 | `kt:strategic-misrepresentation` | `kt:overconfidence-bias` |
@@ -737,6 +740,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:tim-brown` | `kt:design-thinking` |
 | `kt:time-driven-activity-based-costing` | `kt:activity-based-costing` |
 | `kt:time-value-of-money` | `kt:payback-period` |
+| `kt:tom-burns` | `kt:contingency-theory` |
 | `kt:total-cost-of-ownership` | `kt:lowest-price-technically-acceptable` |
 | `kt:trade-credit` | `kt:working-capital` |
 | `kt:trait-theory-of-leadership` | `kt:contingency-theory-of-leadership` |

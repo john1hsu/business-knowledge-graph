@@ -24191,6 +24191,113 @@
       ]
     },
     {
+      "@id": "kt:contingency-theory",
+      "@type": "kto:Theory",
+      "skos:prefLabel": "Contingency Theory: Fitting Organizational Structure to Environment, Technology and Size",
+      "skos:definition": "The theory that there is no single best way to organize: the most effective structure is the one that fits the organization's contingencies, such as environmental uncertainty, technology, task uncertainty and size. Developed from British and American field studies of the late 1950s and 1960s (Burns and Stalker, Woodward, Lawrence and Lorsch), it explains why effective organizations differ in structure.",
+      "kto:domain": "organizational-behavior",
+      "dcterms:created": "2026-12-10",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Contingency Theory",
+          "dcterms:publisher": "SAGE (Encyclopedia of Management Theory, ed. Eric H. Kessler, 2013), entry by Jay W. Lorsch",
+          "schema:url": "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/contingency-theory",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Structural Contingency Theory",
+          "dcterms:publisher": "SAGE (International Encyclopedia of Organization Studies, eds. Clegg and Bailey, 2008)",
+          "schema:url": "https://sk.sagepub.com/ency/edvol/embed/organization/chpt/structural-contingency-theory",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "3.7 Contingency and System Management",
+          "dcterms:publisher": "OpenStax (Principles of Management, Bright and Cortes, 2019)",
+          "schema:url": "https://openstax.org/books/principles-management/pages/3-7-contingency-and-system-management",
+          "kto:sourceType": "textbook"
+        },
+        {
+          "dcterms:title": "Organic and Mechanistic Forms",
+          "dcterms:publisher": "SAGE (Encyclopedia of Management Theory, 2013), entry by Katherine K. Chen",
+          "schema:url": "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/organic-mechanistic-forms",
+          "kto:sourceType": "academic"
+        },
+        {
+          "dcterms:title": "Differentiation and Integration in Complex Organizations",
+          "dcterms:publisher": "Administrative Science Quarterly 12(1), 1967 (Lawrence and Lorsch), record on Scilit",
+          "schema:url": "https://scilit.net/publications/3e7b46f331b51590c4f4d4bc3052b36d",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Strategy and Structural Adjustment to Regain Fit and Performance: In Defence of Contingency Theory",
+          "dcterms:publisher": "Journal of Management Studies 24(1), 1987 (Lex Donaldson), record on IDEAS/RePEc",
+          "schema:url": "https://ideas.repec.org/a/bla/jomstd/v24y1987i1p1-24.html",
+          "kto:sourceType": "peer-reviewed"
+        }
+      ],
+      "kto:file": "articles/organizational-behavior/contingency-theory.md",
+      "skos:altLabel": [
+        "structural contingency theory",
+        "contingency theory of organizations",
+        "contingency approach to organization design",
+        "organizational contingency theory",
+        "contingency school of management"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:organization-theory"
+        },
+        {
+          "@id": "kt:management-theory"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:organizational-structure"
+        },
+        {
+          "@id": "kt:centralization-and-decentralization"
+        },
+        {
+          "@id": "kt:contingency-theory-of-leadership"
+        },
+        {
+          "@id": "kt:mechanistic-and-organic-organizations"
+        },
+        {
+          "@id": "kt:span-of-control"
+        }
+      ],
+      "kto:createdBy": [
+        {
+          "@id": "kt:tom-burns"
+        },
+        {
+          "@id": "kt:joan-woodward"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:differentiation-and-integration-in-complex-organizations-1967"
+        }
+      ],
+      "kto:critiques": [
+        {
+          "@id": "kt:scientific-management"
+        }
+      ],
+      "kto:contrastsWith": [
+        {
+          "@id": "kt:strategic-choice-theory"
+        }
+      ],
+      "kto:influenced": [
+        {
+          "@id": "kt:contingency-theory-of-leadership"
+        }
+      ]
+    },
+    {
       "@id": "kt:decision-making",
       "@type": "kto:Concept",
       "skos:prefLabel": "Decision Making in Organizations: Rational, Bounded and Intuitive Choice",

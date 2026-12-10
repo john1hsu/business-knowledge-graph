@@ -1217,6 +1217,29 @@
     ]
   },
   {
+    "id": "kt:contingency-theory",
+    "title": "Contingency Theory: Fitting Organizational Structure to Environment, Technology and Size",
+    "aliases": [
+      "structural contingency theory",
+      "contingency theory of organizations",
+      "contingency approach to organization design",
+      "organizational contingency theory",
+      "contingency school of management"
+    ],
+    "type": "Theory",
+    "domain": "organizational-behavior",
+    "file": "articles/organizational-behavior/contingency-theory.md",
+    "created": "2026-12-10",
+    "source_urls": [
+      "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/contingency-theory",
+      "https://sk.sagepub.com/ency/edvol/embed/organization/chpt/structural-contingency-theory",
+      "https://openstax.org/books/principles-management/pages/3-7-contingency-and-system-management",
+      "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/organic-mechanistic-forms",
+      "https://scilit.net/publications/3e7b46f331b51590c4f4d4bc3052b36d",
+      "https://ideas.repec.org/a/bla/jomstd/v24y1987i1p1-24.html"
+    ]
+  },
+  {
     "id": "kt:contingency-theory-of-leadership",
     "title": "Contingency Theory of Leadership",
     "aliases": [

@@ -1481,6 +1481,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory-of-leadership> <https://github.com/john1hsu/business-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/business-knowledge-graph/id/fred-fiedler> .
 <https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory-of-leadership> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "leadership-and-management" .
 <https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory-of-leadership> <https://github.com/john1hsu/business-knowledge-graph/ontology#measuredBy> <https://github.com/john1hsu/business-knowledge-graph/id/least-preferred-coworker-scale> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://purl.org/dc/terms/created> "2026-12-10" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2000/01/rdf-schema#label> "Contingency Theory: Fitting Organizational Structure to Environment, Technology and Size" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "contingency approach to organization design" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "contingency school of management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "contingency theory of organizations" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "organizational contingency theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#altLabel> "structural contingency theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/management-theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/organization-theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#definition> "The theory that there is no single best way to organize: the most effective structure is the one that fits the organization's contingencies, such as environmental uncertainty, technology, task uncertainty and size. Developed from British and American field studies of the late 1950s and 1960s (Burns and Stalker, Woodward, Lawrence and Lorsch), it explains why effective organizations differ in structure." .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Contingency Theory: Fitting Organizational Structure to Environment, Technology and Size" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/centralization-and-decentralization> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory-of-leadership> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/mechanistic-and-organic-organizations> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-structure> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/span-of-control> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#contrastsWith> <https://github.com/john1hsu/business-knowledge-graph/id/strategic-choice-theory> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/business-knowledge-graph/id/joan-woodward> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#createdBy> <https://github.com/john1hsu/business-knowledge-graph/id/tom-burns> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#critiques> <https://github.com/john1hsu/business-knowledge-graph/id/scientific-management> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "organizational-behavior" .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory-of-leadership> .
+<https://github.com/john1hsu/business-knowledge-graph/id/contingency-theory> <https://github.com/john1hsu/business-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/business-knowledge-graph/id/differentiation-and-integration-in-complex-organizations-1967> .
 <https://github.com/john1hsu/business-knowledge-graph/id/contract-theory> <http://purl.org/dc/terms/created> "2026-11-14" .
 <https://github.com/john1hsu/business-knowledge-graph/id/contract-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Field> .
 <https://github.com/john1hsu/business-knowledge-graph/id/contract-theory> <http://www.w3.org/2000/01/rdf-schema#label> "Contract Theory: How Incentives and Ownership Shape Agreements" .
@@ -8375,6 +8405,36 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory-of-leadership/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory-of-leadership/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory-of-leadership/s5> <https://schema.org/url> "https://apps.dtic.mil/sti/pdfs/AD0655102.pdf" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> <http://purl.org/dc/terms/publisher> "SAGE (Encyclopedia of Management Theory, ed. Eric H. Kessler, 2013), entry by Jay W. Lorsch" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> <http://purl.org/dc/terms/title> "Contingency Theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s1> <https://schema.org/url> "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/contingency-theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> <http://purl.org/dc/terms/publisher> "SAGE (International Encyclopedia of Organization Studies, eds. Clegg and Bailey, 2008)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> <http://purl.org/dc/terms/title> "Structural Contingency Theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s2> <https://schema.org/url> "https://sk.sagepub.com/ency/edvol/embed/organization/chpt/structural-contingency-theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> <http://purl.org/dc/terms/publisher> "OpenStax (Principles of Management, Bright and Cortes, 2019)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> <http://purl.org/dc/terms/title> "3.7 Contingency and System Management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "textbook" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s3> <https://schema.org/url> "https://openstax.org/books/principles-management/pages/3-7-contingency-and-system-management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> <http://purl.org/dc/terms/publisher> "SAGE (Encyclopedia of Management Theory, 2013), entry by Katherine K. Chen" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> <http://purl.org/dc/terms/title> "Organic and Mechanistic Forms" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "academic" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s4> <https://schema.org/url> "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-management-theory/chpt/organic-mechanistic-forms" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> <http://purl.org/dc/terms/publisher> "Administrative Science Quarterly 12(1), 1967 (Lawrence and Lorsch), record on Scilit" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> <http://purl.org/dc/terms/title> "Differentiation and Integration in Complex Organizations" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s5> <https://schema.org/url> "https://scilit.net/publications/3e7b46f331b51590c4f4d4bc3052b36d" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> <http://purl.org/dc/terms/publisher> "Journal of Management Studies 24(1), 1987 (Lex Donaldson), record on IDEAS/RePEc" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> <http://purl.org/dc/terms/title> "Strategy and Structural Adjustment to Regain Fit and Performance: In Defence of Contingency Theory" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/contingency-theory/s6> <https://schema.org/url> "https://ideas.repec.org/a/bla/jomstd/v24y1987i1p1-24.html" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contract-theory/s1> <http://purl.org/dc/terms/publisher> "Royal Swedish Academy of Sciences" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contract-theory/s1> <http://purl.org/dc/terms/title> "The Prize in Economic Sciences 2016 (press release)" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/contract-theory/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
