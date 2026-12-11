@@ -4549,6 +4549,25 @@
     ]
   },
   {
+    "id": "kt:patient-safety",
+    "title": "Patient Safety: Designing Health Care Operations to Prevent Avoidable Harm",
+    "aliases": [
+      "patient safety movement",
+      "safety of care",
+      "medical error prevention"
+    ],
+    "type": "Concept",
+    "domain": "operations-and-supply-chain",
+    "file": "articles/operations-and-supply-chain/patient-safety.md",
+    "created": "2026-12-11",
+    "source_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "https://www.nationalacademies.org/news/1999/11/preventing-death-and-injury-from-medical-errors-requires-dramatic-system-wide-changes",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1070929",
+      "https://psnet.ahrq.gov/primer/systems-approach"
+    ]
+  },
+  {
     "id": "kt:payback-period",
     "title": "Payback Period: Time to Recover an Investment's Initial Cost",
     "aliases": [

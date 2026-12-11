@@ -23042,6 +23042,91 @@
       ]
     },
     {
+      "@id": "kt:patient-safety",
+      "@type": "kto:Concept",
+      "skos:prefLabel": "Patient Safety: Designing Health Care Operations to Prevent Avoidable Harm",
+      "skos:definition": "The discipline and goal of preventing avoidable harm to patients during health care, treating medical error mainly as a product of system design rather than individual failure. Catalysed by the Institute of Medicine's 1999 report To Err Is Human and James Reason's systems model of error, it applies quality, reliability and root-cause methods to clinical operations.",
+      "kto:domain": "operations-and-supply-chain",
+      "dcterms:created": "2026-12-11",
+      "prov:wasDerivedFrom": [
+        {
+          "dcterms:title": "Patient safety (fact sheet)",
+          "dcterms:publisher": "World Health Organization, 11 September 2023",
+          "schema:url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+          "kto:sourceType": "intergovernmental"
+        },
+        {
+          "dcterms:title": "Preventing Death and Injury From Medical Errors Requires Dramatic, System-Wide Changes",
+          "dcterms:publisher": "National Academies of Sciences (Institute of Medicine news release), 29 November 1999",
+          "schema:url": "https://www.nationalacademies.org/news/1999/11/preventing-death-and-injury-from-medical-errors-requires-dramatic-system-wide-changes",
+          "kto:sourceType": "primary"
+        },
+        {
+          "dcterms:title": "Human error: models and management",
+          "dcterms:publisher": "James Reason, BMJ 2000;320:768-770 (reprinted in Western Journal of Medicine 172(6):393-396)",
+          "schema:url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1070929",
+          "kto:sourceType": "peer-reviewed"
+        },
+        {
+          "dcterms:title": "Systems Approach (Patient Safety Primer)",
+          "dcterms:publisher": "Agency for Healthcare Research and Quality, PSNet, 2024",
+          "schema:url": "https://psnet.ahrq.gov/primer/systems-approach",
+          "kto:sourceType": "government"
+        }
+      ],
+      "kto:file": "articles/operations-and-supply-chain/patient-safety.md",
+      "skos:altLabel": [
+        "patient safety movement",
+        "safety of care",
+        "medical error prevention"
+      ],
+      "skos:broader": [
+        {
+          "@id": "kt:operations-management"
+        },
+        {
+          "@id": "kt:risk-management"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "kt:root-cause-analysis"
+        },
+        {
+          "@id": "kt:psychological-safety"
+        },
+        {
+          "@id": "kt:organizational-culture"
+        },
+        {
+          "@id": "kt:total-quality-management"
+        },
+        {
+          "@id": "kt:five-whys"
+        }
+      ],
+      "kto:influencedBy": [
+        {
+          "@id": "kt:james-reason"
+        }
+      ],
+      "kto:introducedIn": [
+        {
+          "@id": "kt:to-err-is-human"
+        }
+      ],
+      "kto:dependsOn": [
+        {
+          "@id": "kt:high-reliability-organization"
+        }
+      ],
+      "kto:appliesTo": [
+        {
+          "@id": "kt:healthcare-industry"
+        }
+      ]
+    },
+    {
       "@id": "kt:pdca-cycle",
       "@type": "kto:Practice",
       "skos:prefLabel": "PDCA Cycle: Plan-Do-Check-Act Iterative Improvement",

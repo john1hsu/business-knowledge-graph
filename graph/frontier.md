@@ -5,7 +5,6 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | Node | Referenced by |
 |---|---|
 | `kt:international-accounting-standards-board` | `kt:financial-accounting-standards-board`, `kt:goodwill`, `kt:ifrs`, `kt:revenue-recognition-asc-606` |
-| `kt:patient-safety` | `kt:a3-report`, `kt:fault-tree-analysis`, `kt:five-whys`, `kt:root-cause-analysis` |
 | `kt:accounting-fraud` | `kt:whistleblowing`, `kt:enron-scandal`, `kt:xerox` |
 | `kt:alfred-d-chandler-jr` | `kt:general-motors`, `kt:pennsylvania-railroad`, `kt:strategic-management` |
 | `kt:brainstorming` | `kt:design-thinking`, `kt:nominal-group-technique`, `kt:triz` |
@@ -387,6 +386,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:hart-scott-rodino-act` | `kt:mergers-and-acquisitions` |
 | `kt:hau-l-lee` | `kt:bullwhip-effect` |
 | `kt:hawthorne-effect` | `kt:hawthorne-studies` |
+| `kt:healthcare-industry` | `kt:patient-safety` |
 | `kt:henry-hansmann` | `kt:cooperative` |
 | `kt:herb-kelleher` | `kt:southwest-airlines` |
 | `kt:herbalife` | `kt:direct-selling` |
@@ -395,6 +395,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:herfindahl-hirschman-index` | `kt:oligopoly` |
 | `kt:hershey-erp-implementation` | `kt:enterprise-resource-planning` |
 | `kt:hierarchical-production-planning` | `kt:production-planning-and-control` |
+| `kt:high-reliability-organization` | `kt:patient-safety` |
 | `kt:high-speed-steel` | `kt:frederick-winslow-taylor` |
 | `kt:high-yield-bonds` | `kt:leveraged-buyout` |
 | `kt:hindustan-unilever` | `kt:base-of-the-pyramid` |
@@ -438,6 +439,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:james-f-moore` | `kt:business-ecosystem` |
 | `kt:james-g-march` | `kt:exploration-and-exploitation-in-organizational-learning-1991` |
 | `kt:james-macgregor-burns` | `kt:transformational-leadership` |
+| `kt:james-reason` | `kt:patient-safety` |
 | `kt:jay-barney` | `kt:resource-based-view` |
 | `kt:jean-charles-rochet` | `kt:two-sided-market` |
 | `kt:jensens-alpha` | `kt:michael-c-jensen` |
@@ -635,6 +637,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:revenue-premium` | `kt:brand-equity` |
 | `kt:rfm-analysis` | `kt:customer-lifetime-value` |
 | `kt:richard-buchanan` | `kt:design-thinking` |
+| `kt:risk-management` | `kt:patient-safety` |
 | `kt:rjr-nabisco-buyout` | `kt:leveraged-buyout` |
 | `kt:robert-b-wilson` | `kt:bengt-holmstrom` |
 | `kt:robert-burgelman` | `kt:strategic-renewal` |
@@ -740,6 +743,7 @@ Nodes referenced by existing articles but not yet written, ranked by how many ar
 | `kt:tim-brown` | `kt:design-thinking` |
 | `kt:time-driven-activity-based-costing` | `kt:activity-based-costing` |
 | `kt:time-value-of-money` | `kt:payback-period` |
+| `kt:to-err-is-human` | `kt:patient-safety` |
 | `kt:tom-burns` | `kt:contingency-theory` |
 | `kt:total-cost-of-ownership` | `kt:lowest-price-technically-acceptable` |
 | `kt:trade-credit` | `kt:working-capital` |

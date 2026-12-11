@@ -5447,6 +5447,30 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/overconfidence-bias> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "organizational-behavior" .
 <https://github.com/john1hsu/business-knowledge-graph/id/overconfidence-bias> <https://github.com/john1hsu/business-knowledge-graph/ontology#influenced> <https://github.com/john1hsu/business-knowledge-graph/id/behavioral-corporate-finance> .
 <https://github.com/john1hsu/business-knowledge-graph/id/overconfidence-bias> <https://github.com/john1hsu/business-knowledge-graph/ontology#measuredBy> <https://github.com/john1hsu/business-knowledge-graph/id/calibration> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://purl.org/dc/terms/created> "2026-12-11" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Concept> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Safety: Designing Health Care Operations to Prevent Avoidable Harm" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#altLabel> "medical error prevention" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#altLabel> "patient safety movement" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#altLabel> "safety of care" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/operations-management> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#broader> <https://github.com/john1hsu/business-knowledge-graph/id/risk-management> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#definition> "The discipline and goal of preventing avoidable harm to patients during health care, treating medical error mainly as a product of system design rather than individual failure. Catalysed by the Institute of Medicine's 1999 report To Err Is Human and James Reason's systems model of error, it applies quality, reliability and root-cause methods to clinical operations." .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#prefLabel> "Patient Safety: Designing Health Care Operations to Prevent Avoidable Harm" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/five-whys> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/organizational-culture> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/psychological-safety> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/root-cause-analysis> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/2004/02/skos/core#related> <https://github.com/john1hsu/business-knowledge-graph/id/total-quality-management> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <https://github.com/john1hsu/business-knowledge-graph/ontology#appliesTo> <https://github.com/john1hsu/business-knowledge-graph/id/healthcare-industry> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <https://github.com/john1hsu/business-knowledge-graph/ontology#dependsOn> <https://github.com/john1hsu/business-knowledge-graph/id/high-reliability-organization> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <https://github.com/john1hsu/business-knowledge-graph/ontology#domain> "operations-and-supply-chain" .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <https://github.com/john1hsu/business-knowledge-graph/ontology#influencedBy> <https://github.com/john1hsu/business-knowledge-graph/id/james-reason> .
+<https://github.com/john1hsu/business-knowledge-graph/id/patient-safety> <https://github.com/john1hsu/business-knowledge-graph/ontology#introducedIn> <https://github.com/john1hsu/business-knowledge-graph/id/to-err-is-human> .
 <https://github.com/john1hsu/business-knowledge-graph/id/payback-period> <http://purl.org/dc/terms/created> "2026-11-19" .
 <https://github.com/john1hsu/business-knowledge-graph/id/payback-period> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Metric> .
 <https://github.com/john1hsu/business-knowledge-graph/id/payback-period> <http://www.w3.org/2000/01/rdf-schema#label> "Payback Period: Time to Recover an Investment's Initial Cost" .
@@ -12800,6 +12824,26 @@
 <https://github.com/john1hsu/business-knowledge-graph/id/source/overconfidence-bias/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/overconfidence-bias/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "practitioner-journal" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/overconfidence-bias/s4> <https://schema.org/url> "https://arxiv.org/pdf/1305.0741" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> <http://purl.org/dc/terms/publisher> "World Health Organization, 11 September 2023" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> <http://purl.org/dc/terms/title> "Patient safety (fact sheet)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "intergovernmental" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s1> <https://schema.org/url> "https://www.who.int/news-room/fact-sheets/detail/patient-safety" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> <http://purl.org/dc/terms/publisher> "National Academies of Sciences (Institute of Medicine news release), 29 November 1999" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> <http://purl.org/dc/terms/title> "Preventing Death and Injury From Medical Errors Requires Dramatic, System-Wide Changes" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "primary" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s2> <https://schema.org/url> "https://www.nationalacademies.org/news/1999/11/preventing-death-and-injury-from-medical-errors-requires-dramatic-system-wide-changes" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> <http://purl.org/dc/terms/publisher> "James Reason, BMJ 2000;320:768-770 (reprinted in Western Journal of Medicine 172(6):393-396)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> <http://purl.org/dc/terms/title> "Human error: models and management" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "peer-reviewed" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s3> <https://schema.org/url> "https://pmc.ncbi.nlm.nih.gov/articles/PMC1070929" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> <http://purl.org/dc/terms/publisher> "Agency for Healthcare Research and Quality, PSNet, 2024" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> <http://purl.org/dc/terms/title> "Systems Approach (Patient Safety Primer)" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> <https://github.com/john1hsu/business-knowledge-graph/ontology#sourceType> "government" .
+<https://github.com/john1hsu/business-knowledge-graph/id/source/patient-safety/s4> <https://schema.org/url> "https://psnet.ahrq.gov/primer/systems-approach" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/payback-period/s1> <http://purl.org/dc/terms/publisher> "OpenStax, Rice University" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/payback-period/s1> <http://purl.org/dc/terms/title> "Principles of Finance, Section 16.1: Payback Period Method" .
 <https://github.com/john1hsu/business-knowledge-graph/id/source/payback-period/s1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://github.com/john1hsu/business-knowledge-graph/ontology#Source> .
